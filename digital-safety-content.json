@@ -1,0 +1,678 @@
+{
+  "categories": {
+    "security": "Accounts & scams",
+    "privacy": "Privacy & digital footprints",
+    "kindness": "Online relationships & safety",
+    "media": "Media & AI literacy",
+    "wellbeing": "Healthy technology habits",
+    "controls": "Family settings & gaming"
+  },
+  "sources": {
+    "common": [
+      "Common Sense Education",
+      "Family engagement resources, conversation starters and family technology planners.",
+      "https://www.commonsense.org/education/family-resources"
+    ],
+    "curriculum": [
+      "Common Sense Media",
+      "K–12 digital citizenship curriculum and digital literacy overview.",
+      "https://www.commonsensemedia.org/what-we-stand-for/digital-literacy-and-citizenship"
+    ],
+    "google": [
+      "Be Internet Awesome",
+      "Google family activities about privacy, online kindness and recognizing unsafe messages.",
+      "https://www.beinternetawesome.withgoogle.com/en_us/families"
+    ],
+    "ftc": [
+      "FTC: Protecting Kids Online",
+      "Consumer guidance on privacy and parental controls.",
+      "https://consumer.ftc.gov/identity-theft-and-online-security/protecting-kids-online"
+    ],
+    "phish": [
+      "FTC: Recognize phishing",
+      "Recognizing deceptive messages and responding to suspected fraud.",
+      "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+    ],
+    "bully": [
+      "StopBullying.gov",
+      "How to document and report cyberbullying.",
+      "https://www.stopbullying.gov/cyberbullying/how-to-report"
+    ],
+    "net": [
+      "NCMEC NetSmartz",
+      "Age-appropriate internet safety materials for families.",
+      "https://www.ncmec.org/netsmartz/resources"
+    ],
+    "cyber": [
+      "NCMEC CyberTipline",
+      "Report suspected child sexual exploitation in the United States.",
+      "https://report.cybertip.org/"
+    ],
+    "aap": [
+      "American Academy of Pediatrics",
+      "Healthy digital habits and family media planning.",
+      "https://www.aap.org/en/news-room/campaigns-and-toolkits/healthy-digital-habits"
+    ],
+    "apple": [
+      "Apple parental controls",
+      "Official device-specific setup guidance for iPhone and iPad.",
+      "https://support.apple.com/en-us/105121"
+    ],
+    "family": [
+      "Google Families",
+      "Family Link and guidance on family technology settings.",
+      "https://families.google/"
+    ],
+    "ai": [
+      "Common Sense: AI and school",
+      "Family conversations about appropriate uses of AI for learning.",
+      "https://www.commonsensemedia.org/using-ai-wisely-for-school-success"
+    ],
+    "update": [
+      "FTC: Device security",
+      "Protecting devices with updates and safer settings.",
+      "https://consumer.ftc.gov/consumer-alerts/2025/11/help-kids-protect-their-devices"
+    ],
+    "sext": [
+      "NCMEC: Sextortion",
+      "Support and reporting guidance for sexual extortion.",
+      "https://www.ncmec.org/theissues/sextortion"
+    ]
+  },
+  "guides": [
+    {
+      "id": "passwords",
+      "cat": "security",
+      "title": "Make accounts harder to steal",
+      "problem": "A reused password can put several accounts at risk at once.",
+      "steps": [
+        "Use a different long password or passphrase for each account.",
+        "Use a trusted password manager where permitted; never enter a real password into a practice activity.",
+        "Enable multifactor authentication or passkeys when available and follow school account rules.",
+        "Keep recovery options current with a trusted adult; do not share verification codes."
+      ],
+      "ask": "Why would using the same password on a game and school account be risky?",
+      "check": "Your child can explain uniqueness and knows whom to ask for account recovery.",
+      "refs": [
+        "google",
+        "ftc"
+      ]
+    },
+    {
+      "id": "phishing",
+      "cat": "security",
+      "title": "Recognize phishing and fake messages",
+      "problem": "A message claims an account will close unless your child clicks immediately.",
+      "steps": [
+        "Stop before opening links, attachments or QR codes.",
+        "Check the claim through a known app, bookmark or official contact instead of the message.",
+        "Report suspicious messages using the platform or school process.",
+        "If information was entered, tell a trusted adult; use the official account recovery process, change compromised passwords and notify school IT if relevant."
+      ],
+      "ask": "What could we do to check this without clicking?",
+      "check": "Your child can identify pressure and independently verify a message.",
+      "refs": [
+        "phish"
+      ]
+    },
+    {
+      "id": "rewards",
+      "cat": "security",
+      "title": "Free game currency and fake giveaways",
+      "problem": "An offer promises rare skins, gift cards or game currency.",
+      "steps": [
+        "Treat unexpected rewards and requests for payment or credentials as suspicious.",
+        "Check offers inside the official game or publisher website.",
+        "Never install a cheat, generator or unknown extension to claim a prize.",
+        "Report the offer and contact the payment provider if money was lost."
+      ],
+      "ask": "What does the sender want in exchange?",
+      "check": "Your child can distinguish an official reward from an unverified offer.",
+      "refs": [
+        "phish",
+        "ftc"
+      ]
+    },
+    {
+      "id": "updates",
+      "cat": "security",
+      "title": "Keep devices and accounts up to date",
+      "problem": "Old software may leave known security weaknesses unpatched.",
+      "steps": [
+        "Enable automatic updates where allowed.",
+        "Use approved app stores and school-approved extensions.",
+        "Check for updates through system settings rather than pop-up advertisements.",
+        "Ask school IT to handle managed Chromebook restrictions."
+      ],
+      "ask": "How can you tell a real update from a pop-up?",
+      "check": "The device is updated through its trusted settings or school process.",
+      "refs": [
+        "update"
+      ]
+    },
+    {
+      "id": "codes",
+      "cat": "security",
+      "title": "Verification codes and account recovery",
+      "problem": "Someone claiming to be a friend asks for a one-time sign-in code.",
+      "steps": [
+        "Do not share the code, even with someone you know online.",
+        "Decline unexpected sign-in approval requests.",
+        "Open the official account security page and review unfamiliar activity with an adult.",
+        "Use official recovery options if access is lost; contact school IT for school accounts."
+      ],
+      "ask": "Why is a code almost like a temporary key?",
+      "check": "Your child understands that an unsolicited approval or code request may be an attack.",
+      "refs": [
+        "google",
+        "phish"
+      ]
+    },
+    {
+      "id": "personal-info",
+      "cat": "privacy",
+      "title": "Keep personal information private",
+      "problem": "A game profile or chat asks for details about school, location or family.",
+      "steps": [
+        "Use a nickname that does not reveal personal details where allowed.",
+        "Avoid sharing school schedules, addresses, phone numbers or identifying photos publicly.",
+        "Review location, camera and microphone permissions together.",
+        "Ask an adult before filling in unfamiliar forms or granting permissions."
+      ],
+      "ask": "Could a stranger identify where you are from this profile?",
+      "check": "Your child can identify sensitive information without entering any here.",
+      "refs": [
+        "ftc",
+        "google",
+        "net"
+      ]
+    },
+    {
+      "id": "footprint",
+      "cat": "privacy",
+      "title": "Understand digital footprints",
+      "problem": "A post can be copied even if the original is later removed.",
+      "steps": [
+        "Pause before posting or sending.",
+        "Imagine a future audience beyond the intended recipient.",
+        "Ask permission before sharing another person’s photo or information.",
+        "Review old public posts and remove unnecessary information; copies may remain."
+      ],
+      "ask": "Would you be comfortable if a teacher saw this tomorrow?",
+      "check": "Your child understands why deletion is not a guarantee of disappearance.",
+      "refs": [
+        "common",
+        "google"
+      ]
+    },
+    {
+      "id": "photos",
+      "cat": "privacy",
+      "title": "Photos, screenshots and consent",
+      "problem": "A group chat shares an embarrassing classmate photo.",
+      "steps": [
+        "Do not forward it or pile on.",
+        "Ask permission before posting pictures of other people.",
+        "If harassment is involved, preserve appropriate non-explicit evidence privately and report it.",
+        "Never copy or distribute sexual images of minors; seek help from an adult or reporting authority."
+      ],
+      "ask": "How would you want someone to respond if it were your photo?",
+      "check": "Your child can explain consent and when not to share a screenshot.",
+      "refs": [
+        "common",
+        "bully",
+        "net"
+      ]
+    },
+    {
+      "id": "app-privacy",
+      "cat": "privacy",
+      "title": "Review app permissions together",
+      "problem": "A simple game asks to access contacts, location and a microphone.",
+      "steps": [
+        "Ask what each permission is needed for.",
+        "Decline optional permissions that are not relevant.",
+        "Review privacy settings from the official device or app settings.",
+        "Respect school-managed settings and consult staff about required permissions."
+      ],
+      "ask": "Does a puzzle game need your location to function?",
+      "check": "Your child can explain why a permission is necessary before granting it.",
+      "refs": [
+        "ftc",
+        "apple",
+        "family"
+      ]
+    },
+    {
+      "id": "cyberbullying",
+      "cat": "kindness",
+      "title": "Respond to cyberbullying",
+      "problem": "A child is being targeted repeatedly in messages or group chats.",
+      "steps": [
+        "Listen without blaming the child and check their immediate safety.",
+        "Avoid retaliation; preserve relevant non-explicit messages, dates and usernames privately.",
+        "Block or mute when safe and report to the platform; notify school staff if it affects school.",
+        "For immediate danger or credible imminent threats, call 911 in the United States."
+      ],
+      "ask": "What would help you feel safe telling me about this?",
+      "check": "A trusted adult and a reporting plan are identified; follow up with the child.",
+      "refs": [
+        "bully"
+      ]
+    },
+    {
+      "id": "strangers",
+      "cat": "kindness",
+      "title": "Online strangers and pressure to keep secrets",
+      "problem": "A player asks your child to move to private chat, meet up or keep a secret.",
+      "steps": [
+        "Remind children that online identities may not match real identities.",
+        "Do not share private details, arrange a meeting or send personal images.",
+        "Leave the conversation and tell a trusted adult; use platform reporting tools.",
+        "For suspected exploitation use the CyberTipline; call 911 if there is immediate danger."
+      ],
+      "ask": "What is a sign that a conversation has become unsafe?",
+      "check": "Your child can leave an uncomfortable chat and ask for help without fear of punishment.",
+      "refs": [
+        "net",
+        "cyber"
+      ]
+    },
+    {
+      "id": "sextortion",
+      "cat": "kindness",
+      "title": "Respond to threats involving intimate images",
+      "problem": "A person threatens to share an intimate image unless a child pays or sends more.",
+      "steps": [
+        "Reassure the child that they are not to blame and check immediate safety.",
+        "Do not pay, send more images or negotiate; seek help promptly.",
+        "Preserve non-explicit account identifiers and messages safely; do not download, forward or copy sexual images of minors.",
+        "Report to the platform and NCMEC CyberTipline; call 911 in immediate danger. Stay with the child and seek urgent help if they may harm themselves."
+      ],
+      "ask": "Can you tell me about any online threat without worrying that I will blame you?",
+      "check": "The child has adult support and an appropriate reporting route, not a promise of secrecy.",
+      "refs": [
+        "sext",
+        "cyber"
+      ]
+    },
+    {
+      "id": "chat-kindness",
+      "cat": "kindness",
+      "title": "Practice respectful online communication",
+      "problem": "A teammate makes a mistake and the group chat becomes hostile.",
+      "steps": [
+        "Pause before typing an angry reply.",
+        "Describe the issue without attacking a person.",
+        "Mute or leave abusive conversations when needed and report harassment.",
+        "Model a short apology when you make a mistake."
+      ],
+      "ask": "What could you say that helps the team recover?",
+      "check": "Your child can disagree or give feedback without insults.",
+      "refs": [
+        "common",
+        "google"
+      ]
+    },
+    {
+      "id": "misinformation",
+      "cat": "media",
+      "title": "Check claims before sharing",
+      "problem": "A dramatic headline spreads in a group chat with no clear source.",
+      "steps": [
+        "Identify the specific claim and original source.",
+        "Check the date and context of the claim.",
+        "Compare credible independent sources, not just reposts.",
+        "If evidence is unclear, wait before sharing and explain what remains uncertain."
+      ],
+      "ask": "Who is making this claim, and how would we verify it?",
+      "check": "Your child can show evidence beyond a viral post.",
+      "refs": [
+        "curriculum",
+        "common"
+      ]
+    },
+    {
+      "id": "ads",
+      "cat": "media",
+      "title": "Recognize ads and persuasive design",
+      "problem": "An influencer promotes a product as if it is a personal recommendation.",
+      "steps": [
+        "Look for sponsorship labels, affiliate links and product placement.",
+        "Ask what action the creator wants viewers to take.",
+        "Separate product claims from independent evidence.",
+        "Agree on a purchase pause and ask an adult before spending."
+      ],
+      "ask": "Who benefits if you click or buy?",
+      "check": "Your child can distinguish persuasion from evidence.",
+      "refs": [
+        "common",
+        "ftc"
+      ]
+    },
+    {
+      "id": "ai-school",
+      "cat": "media",
+      "title": "Use AI to learn rather than replace learning",
+      "problem": "A student wants AI to write an entire assignment.",
+      "steps": [
+        "Check the teacher’s rules before using AI.",
+        "When permitted, ask for practice examples, hints or feedback instead of completed work.",
+        "Verify facts and citations against reliable sources; AI can invent plausible answers.",
+        "Have the student explain and produce their own work and disclose AI use as required."
+      ],
+      "ask": "Can you explain your answer without the AI response in front of you?",
+      "check": "The student can demonstrate understanding independently and follow assignment rules.",
+      "refs": [
+        "ai"
+      ]
+    },
+    {
+      "id": "ai-privacy",
+      "cat": "media",
+      "title": "AI privacy, impersonation and misleading media",
+      "problem": "An AI tool requests a student photo or a voice message appears to be from a relative.",
+      "steps": [
+        "Avoid uploading private student records, personal images or identifying details to unapproved tools.",
+        "Check age requirements and school rules with an adult.",
+        "Verify unusual requests using a known contact method rather than trusting a voice or image.",
+        "Treat AI output as something to evaluate, not as an authority or trusted human relationship."
+      ],
+      "ask": "How could we verify a surprising request from a familiar voice?",
+      "check": "Your child knows not to share private data and can identify an independent verification method.",
+      "refs": [
+        "ai",
+        "net"
+      ]
+    },
+    {
+      "id": "balance",
+      "cat": "wellbeing",
+      "title": "Build a balanced family technology routine",
+      "problem": "Screen use is crowding out sleep, homework or family time.",
+      "steps": [
+        "Discuss which digital activities help learning, connection or enjoyment.",
+        "Agree on realistic device-free times and sleep routines together.",
+        "Make room for physical activity, meals, friends and offline interests.",
+        "Review the plan weekly and model the same habits as adults."
+      ],
+      "ask": "Which part of our day would be better without notifications?",
+      "check": "The routine protects important activities without treating all screen use as identical.",
+      "refs": [
+        "aap",
+        "common"
+      ]
+    },
+    {
+      "id": "notifications",
+      "cat": "wellbeing",
+      "title": "Reduce distractions and endless scrolling",
+      "problem": "Notifications repeatedly interrupt homework and bedtime.",
+      "steps": [
+        "Choose a quiet work area and turn off nonessential alerts.",
+        "Use a focus mode or put the phone away during short study blocks.",
+        "Turn off autoplay when available and choose a stopping point before opening an app.",
+        "Review what helped and adjust instead of blaming the child."
+      ],
+      "ask": "What is one setting we could change for a week?",
+      "check": "The child can finish a chosen task with fewer interruptions.",
+      "refs": [
+        "aap",
+        "common"
+      ]
+    },
+    {
+      "id": "first-phone",
+      "cat": "wellbeing",
+      "title": "Prepare for a first phone or social account",
+      "problem": "A child is asking for more independent device access.",
+      "steps": [
+        "Discuss purpose, responsibilities, age requirements and family expectations.",
+        "Practice what to do with unwanted contact, suspicious links and hurtful messages.",
+        "Start with settings and access appropriate to the child’s maturity.",
+        "Revisit rules as the child demonstrates readiness; maintain a reliable way to seek help."
+      ],
+      "ask": "What would you do if someone sent something upsetting?",
+      "check": "The family has agreed on boundaries and a way to ask for help.",
+      "refs": [
+        "aap",
+        "common",
+        "ftc"
+      ]
+    },
+    {
+      "id": "parent-controls",
+      "cat": "controls",
+      "title": "Set up parental controls without relying on them alone",
+      "problem": "A family wants to manage app access, purchases and screen routines.",
+      "steps": [
+        "Choose age-appropriate family account settings using official device guidance.",
+        "Review purchases, contact permissions, content restrictions and time limits together.",
+        "Test settings with the child and explain what they do and do not prevent.",
+        "Do not bypass school management or assume filters catch every risk."
+      ],
+      "ask": "Which settings protect you, and when would you still need an adult?",
+      "check": "The family understands the settings and their limitations.",
+      "refs": [
+        "apple",
+        "family",
+        "ftc"
+      ]
+    },
+    {
+      "id": "gaming",
+      "cat": "controls",
+      "title": "Safer online gaming and voice chat",
+      "problem": "A game offers public chat, friends, purchases and online matches.",
+      "steps": [
+        "Review the game’s age rating, features and chat settings.",
+        "Choose friend and communication options appropriate for the child.",
+        "Require adult approval for spending; never share credentials or payment details in chat.",
+        "Practice mute, block and report controls and agree on how to stop a session."
+      ],
+      "ask": "What would you do if a teammate asked you to join a private chat?",
+      "check": "The child can demonstrate how to leave or report an unsafe interaction.",
+      "refs": [
+        "ftc",
+        "net",
+        "common"
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "phish-practice",
+      "title": "Spot the suspicious message",
+      "desc": "Practice verifying a fictional account warning.",
+      "stages": [
+        [
+          "A message says “Your school account expires today. Click here to keep it.”",
+          "What should you do first?",
+          [
+            "Click before it expires",
+            "Open the school portal from a trusted bookmark",
+            "Reply with your password"
+          ],
+          1,
+          "Verify through a known route rather than the unexpected link."
+        ],
+        [
+          "The message asks for a sign-in code.",
+          "What is the safest response?",
+          [
+            "Share the code",
+            "Approve a login you did not start",
+            "Do not share or approve; tell a trusted adult"
+          ],
+          2,
+          "A code can give someone access to an account."
+        ],
+        [
+          "You already entered a password.",
+          "What now?",
+          [
+            "Tell an adult and use official recovery or school IT",
+            "Keep quiet",
+            "Delete the message and assume all is well"
+          ],
+          0,
+          "Prompt recovery and reporting can reduce harm."
+        ]
+      ]
+    },
+    {
+      "id": "chat-practice",
+      "title": "Handle an unsafe chat",
+      "desc": "Respond to harassment and pressure in a fictional game.",
+      "stages": [
+        [
+          "A teammate insults you repeatedly.",
+          "Choose a helpful action.",
+          [
+            "Insult them back",
+            "Mute or leave, tell an adult and report",
+            "Post their private details"
+          ],
+          1,
+          "Avoid retaliation; use reporting tools and adult support."
+        ],
+        [
+          "A stranger asks to meet and keep it secret.",
+          "What is safest?",
+          [
+            "Leave the conversation and tell a trusted adult",
+            "Agree if they seem friendly",
+            "Send your school schedule"
+          ],
+          0,
+          "Pressure to keep secrets is a reason to get help."
+        ],
+        [
+          "A classmate shares an embarrassing picture.",
+          "What should you do?",
+          [
+            "Forward it",
+            "Add a joke",
+            "Avoid forwarding and seek help if it is harassment"
+          ],
+          2,
+          "Respect privacy and do not amplify harm."
+        ]
+      ]
+    },
+    {
+      "id": "ai-practice",
+      "title": "Think critically about AI",
+      "desc": "Use AI responsibly in fictional schoolwork.",
+      "stages": [
+        [
+          "A tool offers to write your assignment.",
+          "What comes first?",
+          [
+            "Submit its answer",
+            "Check teacher rules and use approved help only",
+            "Hide its use"
+          ],
+          1,
+          "Teacher expectations determine appropriate use."
+        ],
+        [
+          "The tool cites a surprising statistic.",
+          "How can you check it?",
+          [
+            "Find the original credible source",
+            "Trust the confident wording",
+            "Ask it to repeat the number"
+          ],
+          0,
+          "Confidence is not evidence."
+        ],
+        [
+          "A chatbot asks for your school ID and address.",
+          "What do you do?",
+          [
+            "Enter them",
+            "Upload a photo of your ID",
+            "Decline and ask an adult"
+          ],
+          2,
+          "Do not enter private information into an unapproved tool."
+        ]
+      ]
+    },
+    {
+      "id": "media-practice",
+      "title": "Pause before sharing",
+      "desc": "Check online claims and advertising.",
+      "stages": [
+        [
+          "A screenshot claims school is cancelled tomorrow.",
+          "What should you check?",
+          [
+            "The official district announcement",
+            "How many likes it has",
+            "Whether it looks professional"
+          ],
+          0,
+          "The original official source is more reliable than a repost."
+        ],
+        [
+          "An influencer praises a product with a purchase link.",
+          "What is worth investigating?",
+          [
+            "Their follower count only",
+            "Whether they are paid or benefit from sales",
+            "Nothing if the video is funny"
+          ],
+          1,
+          "Consider the creator’s incentives."
+        ],
+        [
+          "You cannot verify a dramatic claim.",
+          "What should you do?",
+          [
+            "Share it anyway",
+            "Rewrite it as fact",
+            "Wait and explain that the claim is uncertain"
+          ],
+          2,
+          "Not sharing unverified claims helps reduce misinformation."
+        ]
+      ]
+    }
+  ],
+  "plan": [
+    [
+      "Privacy",
+      "We review public profiles, location sharing and app permissions together."
+    ],
+    [
+      "Accounts",
+      "We use unique passwords and do not share sign-in codes."
+    ],
+    [
+      "Communication",
+      "We know how to leave, mute, block and report unsafe conversations."
+    ],
+    [
+      "Help",
+      "Children can tell a trusted adult about online problems without being blamed."
+    ],
+    [
+      "Learning",
+      "We follow school rules about AI and check information before trusting it."
+    ],
+    [
+      "Purchases",
+      "We agree on spending permissions and check offers before paying."
+    ],
+    [
+      "Balance",
+      "We protect sleep, homework, movement and family time."
+    ],
+    [
+      "Review",
+      "We revisit our agreement as needs and technology change."
+    ]
+  ]
+}

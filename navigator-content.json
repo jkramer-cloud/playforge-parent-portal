@@ -1,0 +1,739 @@
+[
+  {
+    "id": "submit",
+    "topic": "School technology",
+    "title": "My child cannot turn in an assignment",
+    "aliases": [
+      "cant submit homework",
+      "wont turn in",
+      "submission error",
+      "submit assignment",
+      "attach homework",
+      "upload homework",
+      "cannot submit schoolwork"
+    ],
+    "first": "Check whether the correct finished file is attached to the correct assignment. Then check the submission status.",
+    "refs": [
+      "tech:turn-in",
+      "tech:submission-error",
+      "practice:practice-classroom",
+      "tech:formats"
+    ]
+  },
+  {
+    "id": "missing",
+    "topic": "Schoolwork & routines",
+    "title": "My child has a lot of missing assignments",
+    "aliases": [
+      "missing assignments",
+      "missing work",
+      "overdue homework",
+      "late work",
+      "failing due to missing work",
+      "behind in school"
+    ],
+    "first": "Choose one class and identify which work the teacher still accepts. Start with one manageable assignment.",
+    "refs": [
+      "learn:missing-work",
+      "tech:missing",
+      "tech:find-work",
+      "game:class-compass",
+      "learn:ask-teacher"
+    ]
+  },
+  {
+    "id": "guardian",
+    "topic": "School technology",
+    "title": "How can I see what my child needs to do?",
+    "aliases": [
+      "check grades",
+      "parent access",
+      "google classroom parent",
+      "guardian email",
+      "check assignments",
+      "see schoolwork",
+      "parent portal grades"
+    ],
+    "first": "Ask the school which parent access options it provides. Guardian summaries and a student’s own Classroom view are different.",
+    "refs": [
+      "tech:guardians",
+      "tech:find-work",
+      "learn:weekly-planning"
+    ]
+  },
+  {
+    "id": "wifi",
+    "topic": "School technology",
+    "title": "The Chromebook will not connect to the internet",
+    "aliases": [
+      "wifi",
+      "wi fi",
+      "wireless",
+      "internet not working",
+      "offline",
+      "no internet",
+      "network connection"
+    ],
+    "first": "Check whether other devices can connect to your home network before changing anything on a school device.",
+    "refs": [
+      "tech:wifi",
+      "tech:connection",
+      "practice:practice-wifi",
+      "tech:offline"
+    ]
+  },
+  {
+    "id": "login",
+    "topic": "School technology",
+    "title": "My child cannot sign into the school account",
+    "aliases": [
+      "forgot password",
+      "cannot log in",
+      "cant login",
+      "sign in school",
+      "school login",
+      "locked out school",
+      "school password"
+    ],
+    "first": "Check that the correct school account is being used. Contact school support for a forgotten school password.",
+    "refs": [
+      "tech:school-account",
+      "tech:password",
+      "tech:report"
+    ]
+  },
+  {
+    "id": "file",
+    "topic": "School technology",
+    "title": "We cannot find the finished file",
+    "aliases": [
+      "lost file",
+      "find downloads",
+      "where is my file",
+      "missing png",
+      "find document",
+      "exported file",
+      "saved file"
+    ],
+    "first": "Check Downloads and Drive separately. Keep the editable original as well as any required exported copy.",
+    "refs": [
+      "tech:downloads",
+      "tech:drive-find",
+      "tech:formats",
+      "practice:practice-files"
+    ]
+  },
+  {
+    "id": "access",
+    "topic": "School technology",
+    "title": "The teacher cannot open the file",
+    "aliases": [
+      "access denied",
+      "permission denied",
+      "teacher cant open",
+      "request access",
+      "file sharing",
+      "share google doc"
+    ],
+    "first": "Check the file’s sharing settings and the intended recipient, following school rules.",
+    "refs": [
+      "tech:share",
+      "practice:practice-drive",
+      "tech:upload"
+    ]
+  },
+  {
+    "id": "device",
+    "topic": "School technology",
+    "title": "The Chromebook is slow or frozen",
+    "aliases": [
+      "frozen chromebook",
+      "slow computer",
+      "not responding",
+      "stuck screen",
+      "chromebook freezes"
+    ],
+    "first": "Save work if possible and follow the school’s approved restart and support process.",
+    "refs": [
+      "tech:restart",
+      "tech:tabs",
+      "tech:report"
+    ]
+  },
+  {
+    "id": "blocked",
+    "topic": "School technology",
+    "title": "A website is blocked on the school device",
+    "aliases": [
+      "blocked site",
+      "blocked website",
+      "school restrictions",
+      "filter",
+      "school blocked"
+    ],
+    "first": "Check whether the site is required for class. Ask the teacher or IT for approved access rather than bypassing restrictions.",
+    "refs": [
+      "tech:managed",
+      "tech:report"
+    ]
+  },
+  {
+    "id": "multiplication",
+    "topic": "Learning a subject",
+    "title": "My child struggles with multiplication",
+    "aliases": [
+      "times tables",
+      "multiplication facts",
+      "multiply",
+      "math facts",
+      "multiplication practice"
+    ],
+    "first": "Start with a small set of facts and use patterns or groups of objects before adding speed.",
+    "refs": [
+      "learn:facts",
+      "game:multiplication-battleship",
+      "game:line-multiplication-lab",
+      "game:mathjong-tile-quest"
+    ]
+  },
+  {
+    "id": "fractions",
+    "topic": "Learning a subject",
+    "title": "Fractions are confusing",
+    "aliases": [
+      "fraction",
+      "fractions",
+      "numerator",
+      "denominator",
+      "fraction math"
+    ],
+    "first": "Draw equal-sized wholes, divide them into equal parts and ask your child to explain each part.",
+    "refs": [
+      "learn:fractions",
+      "game:learning-highway",
+      "game:math-maze-adventures"
+    ]
+  },
+  {
+    "id": "algebra",
+    "topic": "Learning a subject",
+    "title": "My child cannot solve for x",
+    "aliases": [
+      "unknown x",
+      "solve for x",
+      "algebra",
+      "equation",
+      "equations",
+      "5x",
+      "variables math"
+    ],
+    "first": "Use a simple equation and ask what operation will keep both sides equal.",
+    "refs": [
+      "learn:equations",
+      "lab:balance-lab",
+      "game:math-maze-adventures"
+    ]
+  },
+  {
+    "id": "reading",
+    "topic": "Learning a subject",
+    "title": "My child reads but does not understand the text",
+    "aliases": [
+      "reading comprehension",
+      "understand reading",
+      "main idea",
+      "inference",
+      "reading struggles",
+      "cant understand text"
+    ],
+    "first": "Read a short passage together and ask your child to explain it in their own words.",
+    "refs": [
+      "learn:reading-main",
+      "learn:inference",
+      "learn:vocabulary",
+      "game:mystery-detectives"
+    ]
+  },
+  {
+    "id": "writing",
+    "topic": "Learning a subject",
+    "title": "My child struggles to write an answer",
+    "aliases": [
+      "writing paragraph",
+      "races",
+      "raceces",
+      "writing evidence",
+      "essay",
+      "writing assignment",
+      "sentence structure",
+      "write essay",
+      "writing an essay"
+    ],
+    "first": "Read the prompt together and ask your child to identify what the answer needs to explain.",
+    "refs": [
+      "learn:evidence-writing",
+      "learn:paragraphs",
+      "lab:evidence-lab",
+      "game:ela-writing-workshop",
+      "learn:grammar"
+    ]
+  },
+  {
+    "id": "science",
+    "topic": "Learning a subject",
+    "title": "My child is confused by science experiments",
+    "aliases": [
+      "science variables",
+      "independent variable",
+      "dependent variable",
+      "fair test",
+      "science experiment",
+      "cer",
+      "claim evidence reasoning"
+    ],
+    "first": "Ask what changes, what gets measured and what must stay the same in a fair test.",
+    "refs": [
+      "learn:science-variables",
+      "learn:science-cer",
+      "game:science-investigation-lab"
+    ]
+  },
+  {
+    "id": "focus",
+    "topic": "Schoolwork & routines",
+    "title": "My child keeps getting distracted",
+    "aliases": [
+      "distracted",
+      "distraction",
+      "cannot focus",
+      "cant concentrate",
+      "phone distraction",
+      "procrastination",
+      "focus homework"
+    ],
+    "first": "Choose one short work block and agree where distracting devices or notifications will go.",
+    "refs": [
+      "learn:focus",
+      "learn:start-routine",
+      "routine",
+      "safe:notifications"
+    ]
+  },
+  {
+    "id": "project",
+    "topic": "Schoolwork & routines",
+    "title": "A big school project is due soon",
+    "aliases": [
+      "project deadline",
+      "long term project",
+      "big assignment",
+      "project due",
+      "plan project"
+    ],
+    "first": "Write down the deadline and identify a small piece of the project that can be completed today.",
+    "refs": [
+      "learn:long-project",
+      "lab:project-lab",
+      "game:class-compass",
+      "routine"
+    ]
+  },
+  {
+    "id": "test",
+    "topic": "Schoolwork & routines",
+    "title": "How can I help my child study for a test?",
+    "aliases": [
+      "study test",
+      "exam",
+      "quiz tomorrow",
+      "test prep",
+      "study habits",
+      "memorizing",
+      "studying",
+      "prepare for a test",
+      "prepare test",
+      "review for a test",
+      "test"
+    ],
+    "first": "Ask your child to recall a few answers without notes, check them and revisit the harder ones later.",
+    "refs": [
+      "learn:test-prep",
+      "learn:recall",
+      "learn:spacing",
+      "lab:study-lab",
+      "routine"
+    ]
+  },
+  {
+    "id": "scam",
+    "topic": "Online safety & technology habits",
+    "title": "My child received a suspicious message",
+    "aliases": [
+      "phishing",
+      "scam",
+      "fake giveaway",
+      "suspicious email",
+      "free robux",
+      "free vbucks",
+      "suspicious link",
+      "verification code"
+    ],
+    "first": "Do not click unexpected links or share codes. Verify the message through a known official route.",
+    "refs": [
+      "safe:phishing",
+      "safe:rewards",
+      "safe:codes",
+      "safelab:phish-practice",
+      "source:phish"
+    ]
+  },
+  {
+    "id": "bully",
+    "topic": "Online safety & technology habits",
+    "title": "My child is being bullied online",
+    "aliases": [
+      "cyberbullying",
+      "online bullying",
+      "mean messages",
+      "harassment",
+      "bullied online"
+    ],
+    "first": "Listen without blame, keep appropriate evidence of non-intimate messages and use reporting and blocking tools.",
+    "refs": [
+      "safe:cyberbullying",
+      "safe:chat-kindness",
+      "source:bully"
+    ]
+  },
+  {
+    "id": "unsafe",
+    "topic": "Online safety & technology habits",
+    "title": "Someone online is asking my child for photos or secrets",
+    "aliases": [
+      "stranger online",
+      "grooming",
+      "asking for photos",
+      "unsafe chat",
+      "intimate images",
+      "sextortion",
+      "blackmail",
+      "threatening photos"
+    ],
+    "first": "Prioritize safety, stop contact where safe and seek trusted adult support. Do not forward intimate images. If there is immediate danger, call emergency services.",
+    "refs": [
+      "safe:strangers",
+      "safe:sextortion",
+      "safelab:chat-practice",
+      "source:cyber",
+      "source:net"
+    ]
+  },
+  {
+    "id": "ai",
+    "topic": "Online safety & technology habits",
+    "title": "How should my child use AI for school?",
+    "aliases": [
+      "chatgpt",
+      "artificial intelligence",
+      "ai homework",
+      "ai cheating",
+      "ai privacy",
+      "ai school",
+      "deepfake"
+    ],
+    "first": "Check teacher expectations first. Use AI for explanation or practice only when allowed, and verify the output.",
+    "refs": [
+      "safe:ai-school",
+      "safe:ai-privacy",
+      "safelab:ai-practice"
+    ]
+  },
+  {
+    "id": "screen",
+    "topic": "Online safety & technology habits",
+    "title": "My child spends too much time gaming or on screens",
+    "aliases": [
+      "screen time",
+      "too much gaming",
+      "too much phone",
+      "addicted games",
+      "endless scrolling",
+      "technology balance",
+      "gaming all day"
+    ],
+    "first": "Discuss sleep, schoolwork, activity and relationships, then agree on one achievable change together.",
+    "refs": [
+      "safe:balance",
+      "safe:notifications",
+      "safe:gaming",
+      "safe:parent-controls",
+      "plan",
+      "source:aap"
+    ]
+  },
+  {
+    "id": "controls",
+    "topic": "Online safety & technology habits",
+    "title": "How do I set parental controls?",
+    "aliases": [
+      "parental controls",
+      "family link",
+      "screen time settings",
+      "restrict apps",
+      "first phone",
+      "limit purchases"
+    ],
+    "first": "Review settings with your child and use the official instructions for your device or service.",
+    "refs": [
+      "safe:parent-controls",
+      "safe:first-phone",
+      "safe:gaming",
+      "plan",
+      "source:ftc"
+    ]
+  },
+  {
+    "id": "games",
+    "topic": "Learning a subject",
+    "title": "Which educational games should my child play?",
+    "aliases": [
+      "educational games",
+      "learning games",
+      "grade level games",
+      "what games",
+      "games for school",
+      "playforge games"
+    ],
+    "first": "Choose one specific skill and a short practice session. Use the grade and subject filters to find a starting point.",
+    "refs": [
+      "game-guide",
+      "game:mathdrop-four",
+      "game:valley-word-quest"
+    ]
+  },
+  {
+    "id": "unknown",
+    "topic": "Schoolwork & routines",
+    "title": "I do not know how to help with the assignment",
+    "aliases": [
+      "dont understand homework",
+      "parent doesnt know answer",
+      "unfamiliar homework",
+      "help child homework",
+      "ask teacher",
+      "new math"
+    ],
+    "first": "Ask your child to show the directions and what they have tried. Write down a specific question for the teacher if needed.",
+    "refs": [
+      "learn:stuck",
+      "learn:ask-teacher",
+      "learn:independence"
+    ]
+  },
+  {
+    "id": "esport-basics",
+    "topic": "School esports",
+    "title": "What is school esports?",
+    "aliases": [
+      "school esports",
+      "competitive gaming",
+      "esports club"
+    ],
+    "first": "Ask the coach which games, practices and competitions are offered.",
+    "refs": [
+      "esport:what-is",
+      "esport:club-team",
+      "esport:equipment"
+    ]
+  },
+  {
+    "id": "esport-grades",
+    "topic": "School esports",
+    "title": "Can my child play esports with missing assignments?",
+    "aliases": [
+      "esports eligibility",
+      "esports grades",
+      "failing classes esports"
+    ],
+    "first": "Check the current school eligibility policy and contact the coach about next steps.",
+    "refs": [
+      "esport:eligibility",
+      "esport:balance",
+      "esport-tool:checklist"
+    ]
+  },
+  {
+    "id": "esport-format",
+    "topic": "School esports",
+    "title": "How do esports matches and playoffs work?",
+    "aliases": [
+      "best of three",
+      "best of five",
+      "esports playoffs",
+      "tournament bracket"
+    ],
+    "first": "Identify the event format, then try the fictional series simulator.",
+    "refs": [
+      "esport:best-of",
+      "esport-tool:series",
+      "esport:brackets",
+      "esport:standings"
+    ]
+  },
+  {
+    "id": "esport-forfeit",
+    "topic": "School esports",
+    "title": "What does a forfeit mean?",
+    "aliases": [
+      "forfeit",
+      "awarded win",
+      "opponent did not show",
+      "bye"
+    ],
+    "first": "Ask the coach to confirm the result; an awarded win does not necessarily mean a game was played.",
+    "refs": [
+      "esport:forfeit",
+      "esport:standings"
+    ]
+  },
+  {
+    "id": "esport-team",
+    "topic": "School esports",
+    "title": "How can my child become a better teammate?",
+    "aliases": [
+      "esports teamwork",
+      "team communication",
+      "esports captain",
+      "esports sportsmanship"
+    ],
+    "first": "Choose one supportive communication goal before the next practice.",
+    "refs": [
+      "esport:communication",
+      "esport:leadership",
+      "esport:sportsmanship",
+      "esport-tool:scenarios"
+    ]
+  },
+  {
+    "id": "esport-watch",
+    "topic": "School esports",
+    "title": "How can I understand my child’s esports game?",
+    "aliases": [
+      "watch smash",
+      "pokemon unite",
+      "splatoon",
+      "watch esports"
+    ],
+    "first": "Ask your child to explain the objective before watching a match.",
+    "refs": [
+      "esport:watch",
+      "esport:smash",
+      "esport:splatoon",
+      "esport:unite"
+    ]
+  },
+  {
+    "id": "family-offscreen",
+    "topic": "Family learning",
+    "title": "What can we do together without screens?",
+    "aliases": [
+      "screen free family activity",
+      "offline family learning",
+      "no screens activities",
+      "family challenge at home"
+    ],
+    "first": "Choose a short screen-free challenge using supplies you already have. Take turns and talk about what you notice.",
+    "refs": [
+      "family:stem-1",
+      "family:math-1",
+      "family:words-1",
+      "family:logic-1",
+      "family-week"
+    ]
+  },
+  {
+    "id": "family-games",
+    "topic": "Family learning",
+    "title": "What educational games can we play together?",
+    "aliases": [
+      "parent child game",
+      "family educational games together",
+      "cooperative learning games",
+      "family game night"
+    ],
+    "first": "Choose a game that matches the child’s current skill. Play together or take turns coaching, rather than emphasizing winning.",
+    "refs": [
+      "family:games-1",
+      "family:games-2",
+      "family:games-3",
+      "family:games-4",
+      "family-week"
+    ]
+  },
+  {
+    "id": "percent",
+    "topic": "Learning a subject",
+    "title": "How do I explain percentages?",
+    "aliases": [
+      "decimal percent fraction",
+      "percentages",
+      "percent to decimal"
+    ],
+    "first": "Start with a hundred-square drawing, then connect the three representations.",
+    "refs": [
+      "learn:decimals-percent",
+      "learn:ratios-rates"
+    ]
+  },
+  {
+    "id": "graphs",
+    "topic": "Learning a subject",
+    "title": "My child does not understand graphs",
+    "aliases": [
+      "read graph",
+      "graph axes",
+      "coordinates",
+      "x y graph",
+      "science data"
+    ],
+    "first": "Read the labels and units before interpreting a point or pattern.",
+    "refs": [
+      "learn:coordinate-graphs",
+      "learn:graph-evidence",
+      "game:coordinate-pixel-art"
+    ]
+  },
+  {
+    "id": "revise",
+    "topic": "Learning a subject",
+    "title": "How can my child use teacher feedback?",
+    "aliases": [
+      "revision feedback",
+      "teacher comments",
+      "revise writing",
+      "fix returned writing"
+    ],
+    "first": "Choose one specific revision based on the teacher’s comment.",
+    "refs": [
+      "learn:revise-feedback",
+      "tech:returned",
+      "learn:paragraphs"
+    ]
+  },
+  {
+    "id": "practice-transfer",
+    "topic": "Learning a subject",
+    "title": "How can I tell if an educational game is helping?",
+    "aliases": [
+      "game learning",
+      "learning game mastery",
+      "practice skills",
+      "game score learning"
+    ],
+    "first": "Choose a specific skill and check whether your child can use it away from the game.",
+    "refs": [
+      "learn:learning-choice",
+      "game-guide"
+    ]
+  }
+]

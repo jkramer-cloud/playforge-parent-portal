@@ -1,0 +1,571 @@
+{
+  "categories": {
+    "math": "Kitchen & everyday math",
+    "stem": "STEM & engineering",
+    "words": "Words & stories",
+    "outdoors": "Outdoor discovery",
+    "logic": "Logic & strategy",
+    "games": "PlayForge together",
+    "life": "Life skills & creativity"
+  },
+  "challenges": [
+    {
+      "id": "math-1",
+      "cat": "math",
+      "title": "Fraction café",
+      "min": 1,
+      "max": 6,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil, 12 paper circles",
+      "steps": [
+        "Draw twelve pretend cookies and divide them into equal shares for three people.",
+        "Show one half, one third and one quarter using separate drawings.",
+        "Invent a sharing question for your partner to solve."
+      ],
+      "ask": "How can different fractions represent the same amount?",
+      "extend": "Try equivalent fractions such as 2/4 and 1/2.",
+      "links": [
+        "beadworks",
+        "math-maze-adventures"
+      ]
+    },
+    {
+      "id": "math-2",
+      "cat": "math",
+      "title": "Recipe resize",
+      "min": 4,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "A familiar recipe, paper, pencil",
+      "steps": [
+        "Choose a recipe and write down three ingredient amounts.",
+        "Calculate amounts for half or twice the servings without cooking.",
+        "Check the new quantities by reversing the calculation."
+      ],
+      "ask": "Which amounts were easiest to scale and why?",
+      "extend": "Try scaling from four servings to six.",
+      "links": [
+        "pizza-dough-lab"
+      ]
+    },
+    {
+      "id": "math-3",
+      "cat": "math",
+      "title": "Grocery budget detective",
+      "min": 3,
+      "max": 12,
+      "minutes": 20,
+      "mode": "offline",
+      "materials": "Imaginary grocery prices, paper",
+      "steps": [
+        "Set a pretend budget of $20.",
+        "Create a list of five items with invented prices and choose a meal that fits.",
+        "Compare two different combinations and calculate money left."
+      ],
+      "ask": "What trade-off did you make?",
+      "extend": "Compare unit prices using price divided by quantity.",
+      "links": [
+        "budget-bites"
+      ]
+    },
+    {
+      "id": "math-4",
+      "cat": "math",
+      "title": "Measure your room",
+      "min": 2,
+      "max": 8,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, ruler or measuring tape",
+      "steps": [
+        "Estimate the length and width of a clear floor area.",
+        "Measure safely from floor level and record both results.",
+        "Draw a simple rectangle and compute perimeter or area as appropriate."
+      ],
+      "ask": "How close were your estimates?",
+      "extend": "Use a scale of one square per foot or meter.",
+      "links": [
+        "coordinate-pixel-art"
+      ]
+    },
+    {
+      "id": "stem-1",
+      "cat": "stem",
+      "title": "Paper bridge engineers",
+      "min": 3,
+      "max": 12,
+      "minutes": 20,
+      "mode": "offline",
+      "materials": "Two books, paper, a few coins",
+      "steps": [
+        "Place books close together on a stable table and span the gap with flat paper.",
+        "Add coins one at a time until the paper bends;  remove them.",
+        "Fold a new sheet into a fan shape and repeat with the same gap."
+      ],
+      "ask": "How did the shape change the load it supported?",
+      "extend": "Compare two fold patterns and keep other conditions fixed.",
+      "links": [
+        "bridge-builder-challenge"
+      ]
+    },
+    {
+      "id": "stem-2",
+      "cat": "stem",
+      "title": "Paper helicopter lab",
+      "min": 3,
+      "max": 12,
+      "minutes": 20,
+      "mode": "offline",
+      "materials": "Paper, pencil, child-safe scissors with adult help",
+      "steps": [
+        "Cut and fold a simple paper rotor with two opposite blades and a folded stem.",
+        "Release it from shoulder height over a clear floor and observe.",
+        "Change the blade length on a second model and compare three drops each."
+      ],
+      "ask": "What variable did you change? What did you keep the same?",
+      "extend": "Record drop times using a clock if available.",
+      "links": [
+        "science-investigation-lab"
+      ]
+    },
+    {
+      "id": "stem-3",
+      "cat": "stem",
+      "title": "Shadow tracker",
+      "min": 2,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil, a safe outdoor spot",
+      "steps": [
+        "Mark the shadow of a stationary object on paper without looking at the sun.",
+        "Record the time and shadow direction.",
+        "Return later with an adult and compare the new shadow."
+      ],
+      "ask": "What changed and what might explain it?",
+      "extend": "Draw several observations across a day.",
+      "links": [
+        "valley-star-scout"
+      ]
+    },
+    {
+      "id": "stem-4",
+      "cat": "stem",
+      "title": "Build a paper tower",
+      "min": 1,
+      "max": 12,
+      "minutes": 20,
+      "mode": "offline",
+      "materials": "Six sheets of paper, tape",
+      "steps": [
+        "Agree on a six-sheet material limit and a clear tabletop.",
+        "Design a freestanding tower and test whether it stands for ten seconds.",
+        "Revise the base or supports and compare height and stability."
+      ],
+      "ask": "Which design choice made the biggest difference?",
+      "extend": "Build the tallest stable tower using only three sheets.",
+      "links": [
+        "bridge-builder-challenge"
+      ]
+    },
+    {
+      "id": "words-1",
+      "cat": "words",
+      "title": "Story relay",
+      "min": 1,
+      "max": 12,
+      "minutes": 10,
+      "mode": "offline",
+      "materials": "Paper or spoken words",
+      "steps": [
+        "Pick a character, place and problem.",
+        "Take turns adding one sentence that follows the previous sentence.",
+        "End the story with a solution and retell the main events."
+      ],
+      "ask": "What made the story coherent?",
+      "extend": "Add a twist that was foreshadowed earlier.",
+      "links": [
+        "crossy-words"
+      ]
+    },
+    {
+      "id": "words-2",
+      "cat": "words",
+      "title": "Clue finder",
+      "min": 3,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "A short passage from a book",
+      "steps": [
+        "Read a passage together and choose one question about a character or idea.",
+        "Each person identifies a detail that supports an answer.",
+        "Compare answers and explain how each detail supports the conclusion."
+      ],
+      "ask": "What is evidence and what is an inference?",
+      "extend": "Find two details that support different interpretations.",
+      "links": [
+        "mystery-detectives",
+        "ela-writing-workshop"
+      ]
+    },
+    {
+      "id": "words-3",
+      "cat": "words",
+      "title": "Word detective",
+      "min": 2,
+      "max": 12,
+      "minutes": 10,
+      "mode": "offline",
+      "materials": "A book or magazine, paper",
+      "steps": [
+        "Pick three unfamiliar words from a short passage.",
+        "Guess each meaning from the surrounding words.",
+        "Check a dictionary and make a new sentence using each word."
+      ],
+      "ask": "Which clue helped most?",
+      "extend": "Compare a word with a synonym and explain the difference.",
+      "links": [
+        "valley-word-quest"
+      ]
+    },
+    {
+      "id": "words-4",
+      "cat": "words",
+      "title": "Edit the silly sentence",
+      "min": 2,
+      "max": 8,
+      "minutes": 10,
+      "mode": "offline",
+      "materials": "Paper and pencil",
+      "steps": [
+        "Write a silly sentence with an intentional grammar or punctuation error.",
+        "Swap sentences and explain the correction.",
+        "Rewrite one sentence to make its meaning more precise."
+      ],
+      "ask": "How did your edit improve clarity?",
+      "extend": "Combine two sentences using an appropriate conjunction.",
+      "links": [
+        "grammar-kingdom-sentence-siege"
+      ]
+    },
+    {
+      "id": "outdoors-1",
+      "cat": "outdoors",
+      "title": "Neighborhood map makers",
+      "min": 2,
+      "max": 12,
+      "minutes": 20,
+      "mode": "offline",
+      "materials": "Paper, pencil, adult supervision",
+      "steps": [
+        "Choose a familiar safe route and sketch it from memory.",
+        "Walk with an adult in a safe public area or use a view from home.",
+        "Add landmarks and a direction key without marking private addresses."
+      ],
+      "ask": "Which landmarks made navigation easier?",
+      "extend": "Estimate relative distances and compare to your sketch.",
+      "links": [
+        "valley-geography-quest"
+      ]
+    },
+    {
+      "id": "outdoors-2",
+      "cat": "outdoors",
+      "title": "Nature pattern hunt",
+      "min": 1,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil",
+      "steps": [
+        "Find three visible patterns in plants, stones or clouds without touching unknown organisms.",
+        "Sketch each and describe repeating shapes or symmetry.",
+        "Group the patterns by a rule and explain your choices."
+      ],
+      "ask": "How are the patterns similar or different?",
+      "extend": "Look for a pattern that does not fit your categories.",
+      "links": []
+    },
+    {
+      "id": "outdoors-3",
+      "cat": "outdoors",
+      "title": "Weather observation journal",
+      "min": 2,
+      "max": 12,
+      "minutes": 10,
+      "mode": "offline",
+      "materials": "Paper, pencil, window or sheltered spot",
+      "steps": [
+        "Describe cloud cover, wind signs and precipitation from a safe place.",
+        "Predict one change later today and explain why.",
+        "Check later and compare with your prediction;  never go outside in hazardous weather."
+      ],
+      "ask": "What observations supported your prediction?",
+      "extend": "Repeat for three days and compare the results.",
+      "links": [
+        "valley-star-scout"
+      ]
+    },
+    {
+      "id": "outdoors-4",
+      "cat": "outdoors",
+      "title": "Backyard biodiversity count",
+      "min": 3,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil, adult supervision",
+      "steps": [
+        "Observe one small area from a safe distance.",
+        "Tally different visible types of plants or animals without touching or feeding them.",
+        "Compare counts with a second area or another time of day."
+      ],
+      "ask": "What could affect the number of types you observed?",
+      "extend": "Discuss why a short count cannot represent every species.",
+      "links": []
+    },
+    {
+      "id": "logic-1",
+      "cat": "logic",
+      "title": "Mystery sorting rule",
+      "min": 1,
+      "max": 12,
+      "minutes": 10,
+      "mode": "offline",
+      "materials": "Ten safe household objects",
+      "steps": [
+        "One player secretly sorts objects using an observable rule.",
+        "The other player asks questions and predicts where a new object belongs.",
+        "Reveal the rule and switch roles."
+      ],
+      "ask": "What evidence ruled out other possible rules?",
+      "extend": "Use a rule with two conditions.",
+      "links": [
+        "logic-sweep"
+      ]
+    },
+    {
+      "id": "logic-2",
+      "cat": "logic",
+      "title": "Grid treasure clues",
+      "min": 2,
+      "max": 8,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Two sheets of graph paper",
+      "steps": [
+        "Draw matching 5-by-5 coordinate grids and secretly mark a treasure square.",
+        "Give coordinate or direction clues without showing the answer.",
+        "Swap roles and check each other’s reasoning."
+      ],
+      "ask": "Why do coordinate order and direction matter?",
+      "extend": "Use a larger grid with labeled negative coordinates.",
+      "links": [
+        "coordinate-pixel-art"
+      ]
+    },
+    {
+      "id": "logic-3",
+      "cat": "logic",
+      "title": "Last counter wins",
+      "min": 2,
+      "max": 12,
+      "minutes": 10,
+      "mode": "offline",
+      "materials": "15 paper counters",
+      "steps": [
+        "Place fifteen paper counters on a table.",
+        "Alternate taking one, two or three counters;  the person taking the last wins.",
+        "Play again and compare strategies."
+      ],
+      "ask": "Can you predict a winning position?",
+      "extend": "Change the total or make the last counter lose.",
+      "links": [
+        "peg-quest"
+      ]
+    },
+    {
+      "id": "logic-4",
+      "cat": "logic",
+      "title": "Pattern codebreakers",
+      "min": 3,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil",
+      "steps": [
+        "Invent a short message and shift each letter one position in the alphabet, wrapping Z to A.",
+        "Give your partner the rule and encrypted message.",
+        "Swap roles and check that decoding reverses the rule."
+      ],
+      "ask": "Why does the same rule allow the message to be decoded?",
+      "extend": "Try a different fixed shift.",
+      "links": [
+        "cipher-quest-codebreakers"
+      ]
+    },
+    {
+      "id": "games-1",
+      "cat": "games",
+      "title": "Family Battleship duel",
+      "min": 3,
+      "max": 8,
+      "minutes": 15,
+      "mode": "device",
+      "materials": "One device with internet",
+      "steps": [
+        "Open Multiplication Battleship and select a suitable level.",
+        "Play a short round, explaining a multiplication strategy before each move when possible.",
+        "Switch roles or play together against the computer."
+      ],
+      "ask": "Which facts became easier to recall?",
+      "extend": "Use addition and subtraction for younger learners.",
+      "links": [
+        "multiplication-battleship",
+        "addition-subtraction-battleship"
+      ]
+    },
+    {
+      "id": "games-2",
+      "cat": "games",
+      "title": "Connect Four math match",
+      "min": 1,
+      "max": 12,
+      "minutes": 15,
+      "mode": "device",
+      "materials": "One device with internet",
+      "steps": [
+        "Open MathDrop Four and choose appropriate settings for both players.",
+        "Take turns solving a problem and making a strategic move.",
+        "Discuss one math strategy and one board strategy after the round."
+      ],
+      "ask": "How did your choices affect the result?",
+      "extend": "Try a different math topic instead of increasing speed.",
+      "links": [
+        "mathdrop-four"
+      ]
+    },
+    {
+      "id": "games-3",
+      "cat": "games",
+      "title": "Chess coach swap",
+      "min": 4,
+      "max": 12,
+      "minutes": 20,
+      "mode": "device",
+      "materials": "One device with internet",
+      "steps": [
+        "Open Chess Academy and choose a lesson or suitable game.",
+        "Take turns being the player and the coach, asking about legal moves and threats.",
+        "Review one move that helped or hurt your position."
+      ],
+      "ask": "What did you notice before making a move?",
+      "extend": "Try a guided lesson before a full match.",
+      "links": [
+        "immortal-snail-chess-3d"
+      ]
+    },
+    {
+      "id": "games-4",
+      "cat": "games",
+      "title": "Geography team quest",
+      "min": 3,
+      "max": 12,
+      "minutes": 15,
+      "mode": "device",
+      "materials": "One device with internet",
+      "steps": [
+        "Open Valley Geography Quest and choose a region.",
+        "Work together on a few locations, naming a nearby state or landmark as a clue.",
+        "Retry missed locations without competing for speed."
+      ],
+      "ask": "Which geographic connections helped you remember?",
+      "extend": "Draw a simple map afterward from memory.",
+      "links": [
+        "valley-geography-quest"
+      ]
+    },
+    {
+      "id": "life-1",
+      "cat": "life",
+      "title": "Plan a pretend weekend",
+      "min": 3,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil",
+      "steps": [
+        "Choose three imaginary weekend tasks and estimate their lengths.",
+        "Arrange them into a schedule with breaks and travel time.",
+        "Revise when one task takes longer than expected."
+      ],
+      "ask": "Why is buffer time useful?",
+      "extend": "Make two plans with different priorities.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "life-2",
+      "cat": "life",
+      "title": "Design a helpful sign",
+      "min": 1,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, colored pencils",
+      "steps": [
+        "Choose a real household routine that needs a reminder.",
+        "Design a sign using a short message and a clear symbol.",
+        "Ask a partner to explain it without hints and revise if needed."
+      ],
+      "ask": "How did color, size or wording affect readability?",
+      "extend": "Make a version with high contrast and fewer words.",
+      "links": []
+    },
+    {
+      "id": "life-3",
+      "cat": "life",
+      "title": "Needs versus wants",
+      "min": 3,
+      "max": 12,
+      "minutes": 15,
+      "mode": "offline",
+      "materials": "Paper, pencil",
+      "steps": [
+        "Invent a $30 budget and eight possible purchases.",
+        "Sort purchases into needs and wants for a fictional situation.",
+        "Choose what to buy and explain what you delayed."
+      ],
+      "ask": "How can priorities change with circumstances?",
+      "extend": "Add an unexpected expense and adjust the budget.",
+      "links": [
+        "nachesopoly",
+        "valley-life-journey"
+      ]
+    },
+    {
+      "id": "life-4",
+      "cat": "life",
+      "title": "Family fact check",
+      "min": 5,
+      "max": 12,
+      "minutes": 15,
+      "mode": "flexible",
+      "materials": "Paper, a reference book or adult-supervised internet",
+      "steps": [
+        "Choose a harmless factual claim about an animal or place.",
+        "Find two independent reputable references and compare what they say.",
+        "Write a one-sentence conclusion and note any uncertainty."
+      ],
+      "ask": "What made a source trustworthy?",
+      "extend": "Compare a primary source with a summary.",
+      "links": [
+        "naches-knowledge-showdown"
+      ]
+    }
+  ]
+}

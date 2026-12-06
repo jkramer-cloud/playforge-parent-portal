@@ -1,0 +1,50 @@
+{
+  "test_origin": "isolated set_content with simulated storage",
+  "counts": {
+    "catalog": 49,
+    "learning": 34,
+    "issues": 38,
+    "index": 225,
+    "unique": 225,
+    "unresolved": []
+  },
+  "home_search": true,
+  "reading_filters_favorites": true,
+  "spanish": true,
+  "internal_routes": {
+    "checked": 162,
+    "bad": []
+  },
+  "overflow_320": [],
+  "overflow_390": [],
+  "overflow_768": [],
+  "overflow_1280": [],
+  "print_css": {
+    "header_hidden": true,
+    "text": "rgb(0, 0, 0)"
+  },
+  "page_errors": [],
+  "prior_content_regression": {
+    "unchanged_embedded": [
+      "catalog",
+      "techGuides",
+      "techPractice",
+      "safety",
+      "family",
+      "esports"
+    ],
+    "learning_prior_guides_preserved": true,
+    "navigator_prior_issues_preserved": true
+  },
+  "source_snapshot_sync": [
+    "learning-content.json",
+    "navigator-content.json"
+  ],
+  "catalog_source": {
+    "version": "32.2",
+    "blob": "b460484679323630de1d8fbefcb633dcf810f9f0",
+    "available_listings": 54,
+    "family_listings": 49,
+    "note": "Read-only recheck; deployed game and external URLs not tested."
+  }
+}

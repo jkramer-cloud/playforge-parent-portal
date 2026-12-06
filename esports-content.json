@@ -1,0 +1,482 @@
+{
+  "categories": {
+    "start": "Esports fundamentals",
+    "match": "Matches & tournaments",
+    "team": "Teamwork & sportsmanship",
+    "family": "Family support & healthy habits",
+    "games": "Understand the games"
+  },
+  "guides": [
+    {
+      "cat": "start",
+      "id": "what-is",
+      "title": "What is school esports?",
+      "desc": "School esports is organized competition using video games, with scheduled practices, opponents, rules and adult supervision when offered through a school. The aim is to develop skills and participate responsibly, not simply spend more hours gaming.",
+      "steps": [
+        "Ask which titles and formats the school offers.",
+        "Find out who supervises practice and competition.",
+        "Ask your child what skill they want to improve this season."
+      ],
+      "ask": "What is different about playing with a team versus playing alone at home?",
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "cat": "start",
+      "id": "club-team",
+      "title": "Club, team or competitive roster?",
+      "desc": "A club may include recreational members while a competitive roster represents the school in scheduled matches. Programs differ in selection, attendance and expectations.",
+      "steps": [
+        "Ask the coach how students join and how teams are selected.",
+        "Check attendance, eligibility and behavior expectations.",
+        "Ask how students who are not on a starting roster can participate."
+      ],
+      "ask": "What would make participation meaningful even if you are not starting?",
+      "sources": [
+        "intro",
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "start",
+      "id": "eligibility",
+      "title": "Grades, attendance and eligibility",
+      "desc": "Schools and leagues can require academic progress, attendance and conduct standards. Eligibility is not universal; the school and current competition rules determine participation.",
+      "steps": [
+        "Request the current written eligibility policy.",
+        "Review missing work with your child and make a manageable catch-up plan.",
+        "Ask the coach how eligibility is checked and how a student can return after becoming ineligible."
+      ],
+      "ask": "What is one schoolwork goal you can finish before your next practice?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "start",
+      "id": "equipment",
+      "title": "Equipment, accounts and costs",
+      "desc": "Some schools supply equipment and supervised accounts; others have different arrangements. Buying a console or game is not automatically required.",
+      "steps": [
+        "Ask what the school provides before buying equipment.",
+        "Check whether permission, accounts or subscriptions are needed.",
+        "Use age-appropriate settings and ask the coach before linking personal accounts."
+      ],
+      "ask": "What can we practice without buying anything new?",
+      "sources": [
+        "rulebook",
+        "ratings"
+      ]
+    },
+    {
+      "cat": "match",
+      "id": "best-of",
+      "title": "What does best-of-three mean?",
+      "desc": "A best-of-three series ends when one side wins two games. A best-of-five ends at three wins. A game, series and team match can mean different things in different rulebooks.",
+      "steps": [
+        "Identify what a game and a match mean in your league.",
+        "Count game wins, not accumulated points unless the rulebook says otherwise.",
+        "Stop counting when one side reaches the required wins."
+      ],
+      "ask": "If the score is 1–1 in a best-of-three, what happens next?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "match",
+      "id": "standings",
+      "title": "Records, standings and tiebreakers",
+      "desc": "A record such as 4–1 normally describes four match wins and one loss, but standings can use other scoring systems. Game differential, head-to-head results or other tiebreakers may matter.",
+      "steps": [
+        "Check whether the displayed record counts games or matches.",
+        "Read the official tiebreaking method rather than guessing from win totals.",
+        "Distinguish played matches from awarded results."
+      ],
+      "ask": "How could two teams have the same match record but different game records?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "match",
+      "id": "brackets",
+      "title": "Brackets, playoffs and championships",
+      "desc": "In a single-elimination bracket a loss ends the team's championship path; double elimination commonly allows a team to continue through a lower bracket after one loss. Round robin schedules each participant against the others in its group.",
+      "steps": [
+        "Find the format and qualification rules for this particular event.",
+        "Follow the winner and loser paths on the official bracket.",
+        "Confirm the final schedule, since playoff days may differ from regular practice."
+      ],
+      "ask": "How does the format change the team's next step after a loss?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "match",
+      "id": "forfeit",
+      "title": "Forfeits, byes and rescheduling",
+      "desc": "A forfeit is an awarded result under competition rules; a bye is a scheduled advancement or round without an opponent. Neither necessarily means the team played a game.",
+      "steps": [
+        "Wait for the coach or organizer to confirm the recorded outcome.",
+        "Separate results from actual games played when discussing progress.",
+        "Use the available practice time constructively and avoid criticizing the absent team."
+      ],
+      "ask": "What can we celebrate about preparation even when no match was played?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "team",
+      "id": "roles",
+      "title": "Team roles and substitutes",
+      "desc": "A starting player participates in the scheduled lineup; a substitute can fill a role when allowed. Captains often help coordinate teammates, while coaches oversee conduct and decisions under the rules.",
+      "steps": [
+        "Ask your child to describe their assigned role.",
+        "Discuss how to prepare for a substitute opportunity.",
+        "Recognize helpful observation and encouragement, not only wins."
+      ],
+      "ask": "How did someone who was not the highest scorer help the team?",
+      "sources": [
+        "intro",
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "team",
+      "id": "communication",
+      "title": "Communication that helps a team",
+      "desc": "Useful callouts are short, timely and specific. Listening, confirming plans and avoiding distracting chatter are learned team skills.",
+      "steps": [
+        "Practice describing a location or objective in one sentence.",
+        "Agree to acknowledge important calls and avoid talking over teammates.",
+        "Review one communication success and one improvement after a match."
+      ],
+      "ask": "What could you say that would help a teammate in the next ten seconds?",
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "cat": "team",
+      "id": "leadership",
+      "title": "Leadership without blaming teammates",
+      "desc": "A captain or informal leader helps the group stay organized and makes room for other voices. Leadership is not permission to insult or control teammates.",
+      "steps": [
+        "Ask the group for a shared objective before a match.",
+        "After a mistake, name the next useful action instead of the person responsible.",
+        "Invite quieter teammates to contribute during a debrief."
+      ],
+      "ask": "What is one action a leader could take when the team starts arguing?",
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "cat": "team",
+      "id": "sportsmanship",
+      "title": "Sportsmanship when winning or losing",
+      "desc": "Competitive disappointment is normal. Players remain responsible for respectful behavior, following rules and treating opponents fairly.",
+      "steps": [
+        "Agree on a respectful greeting and closing statement.",
+        "Pause before reacting to a frustrating result.",
+        "Report suspected rule violations to the coach or official rather than retaliating."
+      ],
+      "ask": "How can you show respect after a difficult loss?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "team",
+      "id": "fair-play",
+      "title": "Fair play, cheating and account sharing",
+      "desc": "Competitive integrity means following the permitted settings, tools, roster and account rules. A shortcut that breaks the rules harms the competition even if it seems common online.",
+      "steps": [
+        "Read the current rules for permitted controllers and settings.",
+        "Do not use unauthorized assistance, impersonation or account access.",
+        "Ask an official before using a questionable feature."
+      ],
+      "ask": "How could winning unfairly hurt the whole team?",
+      "sources": [
+        "rulebook"
+      ]
+    },
+    {
+      "cat": "team",
+      "id": "practice",
+      "title": "Practice deliberately instead of grinding",
+      "desc": "A useful practice session has a narrow skill goal and feedback. Longer play is not automatically better practice.",
+      "steps": [
+        "Choose one skill, such as timing, positioning or clear calls.",
+        "Practice it in a short session with breaks.",
+        "Review one attempt, identify a change and stop at the agreed time."
+      ],
+      "ask": "What did you change after reviewing your first attempt?",
+      "sources": [
+        "media"
+      ]
+    },
+    {
+      "cat": "family",
+      "id": "match-day",
+      "title": "A parent's match-day checklist",
+      "desc": "Families can support participation through predictable logistics, encouragement and communication with the coach.",
+      "steps": [
+        "Confirm start and pickup times, location and permission requirements.",
+        "Check that schoolwork and any eligibility steps are addressed.",
+        "Ask your child about effort and teamwork afterward rather than only the score."
+      ],
+      "ask": "What would you like me to do before and after a match?",
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "cat": "family",
+      "id": "balance",
+      "title": "Balance esports with sleep and schoolwork",
+      "desc": "Organized competition should fit alongside sleep, school responsibilities, meals, exercise and other interests. Family limits work best when discussed and applied consistently.",
+      "steps": [
+        "Agree on a practice window and a stopping time that protects bedtime.",
+        "Plan homework, meals and activity around scheduled competition.",
+        "Review the plan when gaming crowds out responsibilities or rest."
+      ],
+      "ask": "Which activity would you protect even during a busy esports week?",
+      "sources": [
+        "media"
+      ]
+    },
+    {
+      "cat": "family",
+      "id": "online-chat",
+      "title": "Voice chat, privacy and safe competition",
+      "desc": "Team voice chat can help coordination but may expose children to unwanted contact or harassment. Use approved channels and follow school supervision rules.",
+      "steps": [
+        "Ask which chat service and contacts are approved.",
+        "Review mute, block and report features together.",
+        "Tell a trusted adult about threatening or inappropriate contact without continuing the conversation."
+      ],
+      "ask": "Who would you tell if a player sends a threatening message?",
+      "sources": [
+        "online"
+      ]
+    },
+    {
+      "cat": "family",
+      "id": "ratings",
+      "title": "Game ratings and in-game purchases",
+      "desc": "Age ratings describe content, while additional rating information can identify interactions and purchases. A rating does not replace family judgment about online contacts or spending.",
+      "steps": [
+        "Read the rating, content descriptors and interactive elements.",
+        "Confirm whether purchases or public chat are necessary for the school activity.",
+        "Set purchase approvals and review permissions before playing."
+      ],
+      "ask": "What features should we check before installing a game?",
+      "sources": [
+        "ratings"
+      ]
+    },
+    {
+      "cat": "family",
+      "id": "watch",
+      "title": "How to watch and encourage a match",
+      "desc": "You do not need to be an expert player to be a supportive spectator. Watch the team's objective, communication and adjustments.",
+      "steps": [
+        "Ask your child to explain the main objective before watching.",
+        "Cheer effort and teamwork without giving unauthorized coaching during play.",
+        "Ask one open question afterward, then listen."
+      ],
+      "ask": "What was a decision your team made well today?",
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "cat": "family",
+      "id": "careers",
+      "title": "Careers beyond being a professional player",
+      "desc": "Organized esports may offer practice in event logistics, broadcasting, design, technology and teamwork. Professional playing careers are uncertain and should not be treated as a guaranteed outcome.",
+      "steps": [
+        "Ask about opportunities to help with event setup or analysis.",
+        "Explore related skills in school subjects and projects.",
+        "Keep educational and career options broad rather than relying on prize money."
+      ],
+      "ask": "Which non-playing role would you like to learn about?",
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "cat": "games",
+      "id": "smash",
+      "title": "Super Smash Bros. Ultimate: spectator guide",
+      "desc": "Players use attacks and movement to send opponents off the stage. Many competitive formats use stocks (limited lives), but the league determines actual settings and match structure.",
+      "steps": [
+        "Ask how many players, stocks and games are used in this event.",
+        "Watch how players recover to the stage and adapt to opponents.",
+        "Ask about a good defensive decision rather than only the winning attack."
+      ],
+      "ask": "How did the player change their approach after losing a stock?",
+      "sources": [
+        "smash"
+      ]
+    },
+    {
+      "cat": "games",
+      "id": "splatoon",
+      "title": "Splatoon 3: spectator guide",
+      "desc": "In Turf War, two teams of four compete to ink the largest area. Other modes use different objectives, so identify the mode before interpreting a score.",
+      "steps": [
+        "Ask which mode is being played.",
+        "Watch map coverage, coordination and objective control.",
+        "Notice how teammates support each other instead of chasing individual statistics."
+      ],
+      "ask": "Why might a player help control space instead of pursuing a rival?",
+      "sources": [
+        "splatoon"
+      ]
+    },
+    {
+      "cat": "games",
+      "id": "unite",
+      "title": "Pokémon UNITE: spectator guide",
+      "desc": "In its standard team battles, two groups of five compete to score points. Positioning, teamwork and objective decisions matter; availability and school competition rules may change.",
+      "steps": [
+        "Ask which mode and current rules the coach uses.",
+        "Watch the team score, map movement and coordinated objectives.",
+        "Discuss how teammates with different roles contribute to the result."
+      ],
+      "ask": "How can a teammate contribute without scoring the most points?",
+      "sources": [
+        "unite"
+      ]
+    }
+  ],
+  "sources": {
+    "intro": [
+      "PlayVS — Introduction to esports",
+      "General school esports overview; not a local school policy.",
+      "https://help.playvs.com/en/articles/4919246-parents-introduction-to-esports"
+    ],
+    "rulebook": [
+      "PlayVS — Middle school competition rulebook",
+      "Example of a league rulebook. Check your own league and school policies.",
+      "https://help.playvs.com/en/articles/9006171-middle-school-competition-rulebook"
+    ],
+    "media": [
+      "HealthyChildren.org — Family media plan",
+      "American Academy of Pediatrics family media planning resource.",
+      "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx"
+    ],
+    "online": [
+      "HealthyChildren.org — Multiplayer game safety",
+      "Family online gaming safety guidance.",
+      "https://www.healthychildren.org/English/family-life/Media/Pages/multiplayer-games-online-how-to-help-keep-kids-safe.aspx"
+    ],
+    "ratings": [
+      "ESRB — Ratings guide",
+      "Content descriptors and interactive elements.",
+      "https://www.esrb.org/ratings-guide/"
+    ],
+    "smash": [
+      "Nintendo — How to Smash",
+      "Official game basics.",
+      "https://www.smashbros.com/en_US/howtoplay/basic.html"
+    ],
+    "splatoon": [
+      "Nintendo — Splatoon 3 gameplay",
+      "Official game mode overview.",
+      "https://splatoon.nintendo.com/en/gameplay/"
+    ],
+    "unite": [
+      "Pokémon UNITE — official overview",
+      "Game objective and team play.",
+      "https://unite.pokemon.com/overview/"
+    ]
+  },
+  "glossary": {
+    "Roster": "List of eligible team members.",
+    "Starter": "Player assigned to the initial lineup.",
+    "Substitute": "Player available to enter when permitted.",
+    "Captain": "Player who helps coordinate the team.",
+    "Callout": "Short, useful information shared with teammates.",
+    "Objective": "A goal that contributes to winning a game.",
+    "Match": "A scheduled contest; may contain several games.",
+    "Series": "A set of games between opponents.",
+    "Best-of-three": "First to two game wins.",
+    "Best-of-five": "First to three game wins.",
+    "Seed": "Initial placement in a bracket or group.",
+    "Bracket": "Diagram showing advancement through rounds.",
+    "Round robin": "Format in which each participant plays every other participant in its group.",
+    "Single elimination": "A loss ends advancement toward the championship.",
+    "Double elimination": "Usually a team is eliminated after two losses; final rules vary.",
+    "Bye": "Round or advancement without a scheduled opponent.",
+    "Forfeit": "Result awarded under rules when a participant cannot or does not play.",
+    "Tiebreaker": "Rule for separating equal standings.",
+    "Game differential": "Game wins minus game losses, when used by a league.",
+    "Scrimmage": "Practice contest rather than an official match.",
+    "Tilt": "Frustration that disrupts decision-making.",
+    "GG": "Good game; often a respectful closing message.",
+    "Stock": "A limited life in a fighting game format."
+  },
+  "checklist": [
+    "Confirm practice, match and pickup times.",
+    "Read school eligibility and attendance rules.",
+    "Check equipment, permission and approved accounts with the coach.",
+    "Set homework, sleep and break expectations.",
+    "Agree on approved communication channels and purchase rules.",
+    "Ask how the student can report concerns or unsafe contact.",
+    "Encourage respectful communication, even in losses.",
+    "Ask what the student learned, not only whether they won."
+  ],
+  "scenarios": [
+    {
+      "title": "A teammate makes a mistake",
+      "prompt": "The team loses a round after a missed callout. What is most helpful?",
+      "choices": [
+        "Blame the player in team chat.",
+        "Agree on a clearer callout for the next round.",
+        "Stop communicating entirely."
+      ],
+      "correct": 1,
+      "feedback": "A specific, forward-looking change helps the team recover without blaming a teammate."
+    },
+    {
+      "title": "A match is awarded by forfeit",
+      "prompt": "The opponent does not attend and the organizer confirms an awarded win. What should you say?",
+      "choices": [
+        "We played and won every game.",
+        "The opponents are afraid of us.",
+        "We received a win; we can use the time to practice."
+      ],
+      "correct": 2,
+      "feedback": "Be accurate about the result and respectful of the opponent. Awarded wins and games played are different."
+    },
+    {
+      "title": "Schoolwork is falling behind",
+      "prompt": "Your child wants extra practice but has missing assignments. What is a reasonable next step?",
+      "choices": [
+        "Review the written eligibility policy and make a catch-up plan.",
+        "Ignore the assignments until the season ends.",
+        "Assume every league has the same eligibility rules."
+      ],
+      "correct": 0,
+      "feedback": "Use the school’s actual policy and a specific academic plan. Ask the coach how participation is restored."
+    },
+    {
+      "title": "An unknown player sends a threat",
+      "prompt": "Someone sends a threatening message in a game chat. What should your child do?",
+      "choices": [
+        "Respond with a threat.",
+        "Disengage, tell a trusted adult and use approved reporting tools.",
+        "Keep it secret from the coach."
+      ],
+      "correct": 1,
+      "feedback": "Do not escalate. Tell a trusted adult and follow approved reporting procedures. For immediate danger, contact emergency services."
+    }
+  ]
+}

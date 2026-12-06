@@ -1,0 +1,665 @@
+{
+  "guides": [
+    {
+      "id": "wifi",
+      "cat": "device",
+      "title": "Connect to home Wi-Fi",
+      "problem": "The Chromebook says it is offline or websites will not open.",
+      "steps": [
+        "Select the time in the lower-right corner, then the network control.",
+        "Turn Wi-Fi on and choose your own trusted home network.",
+        "Have the authorized household member enter the network password on the device.",
+        "Open a familiar school website to check the connection."
+      ],
+      "check": "A school website loads and the Wi-Fi indicator shows a connection.",
+      "escalate": "If other devices work but this Chromebook does not, contact school technology support. Do not remove school network settings.",
+      "source": "https://support.google.com/chromebook/answer/1047420",
+      "keywords": "internet wireless connection"
+    },
+    {
+      "id": "charge",
+      "cat": "device",
+      "title": "Chromebook will not charge",
+      "problem": "The battery is low, or the screen stays black.",
+      "steps": [
+        "Use the school-issued or approved compatible charger and an outlet you know works.",
+        "Check the connector is fully seated without forcing it.",
+        "Allow time to charge, then press the normal power button.",
+        "Check for a charging indicator if the model has one."
+      ],
+      "check": "The battery indicator increases or the device starts.",
+      "escalate": "Stop using a swollen, unusually hot, wet or damaged device or charger; contact the school. Do not open the case.",
+      "source": "https://support.google.com/chromebook/answer/6309225",
+      "keywords": "battery power black screen"
+    },
+    {
+      "id": "restart",
+      "cat": "device",
+      "title": "Restart a slow or frozen Chromebook",
+      "problem": "Pages stop responding, or the device feels unusually slow.",
+      "steps": [
+        "If possible, save open work and wait for cloud changes to sync.",
+        "Close unused tabs and reopen the affected page.",
+        "If the problem persists, use the power menu to shut down, then start again.",
+        "Try the same task with only the necessary tabs open."
+      ],
+      "check": "The task works without losing the saved document.",
+      "escalate": "If it repeatedly freezes, report the app and circumstances to school IT. Do not factory reset a managed device.",
+      "source": "https://support.google.com/chromebook/answer/6309225",
+      "keywords": "lag crash frozen reset"
+    },
+    {
+      "id": "audio",
+      "cat": "device",
+      "title": "Fix missing sound or microphone",
+      "problem": "A lesson video is silent, or a microphone is not working.",
+      "steps": [
+        "Check volume and mute using the lower-right quick settings.",
+        "Check that the intended headphones or speakers are connected and selected.",
+        "For microphone issues, check the app’s input selection and whether permission is allowed.",
+        "Test with a school-approved app or media clip."
+      ],
+      "check": "You hear the test sound or the intended microphone responds.",
+      "escalate": "If settings are locked, or hardware is damaged, contact IT. Do not grant unrelated websites microphone access.",
+      "source": "https://support.google.com/chromebook/answer/6309225",
+      "keywords": "headphones speaker mute camera"
+    },
+    {
+      "id": "school-account",
+      "cat": "accounts",
+      "title": "Use the correct school account",
+      "problem": "Classroom shows no classes or says a file is inaccessible.",
+      "steps": [
+        "Have your child open the school-approved sign-in page.",
+        "Ask them to check the account avatar or displayed email, without sharing a password.",
+        "Switch to the school account if the school permits multiple accounts.",
+        "Return to Classroom and look for the expected class."
+      ],
+      "check": "The correct classes are visible under the student’s school account.",
+      "escalate": "If access fails, use the school’s approved account recovery process. Parents should use authorized guardian access, not impersonate students.",
+      "source": "https://support.google.com/edu/classroom/answer/6020284",
+      "keywords": "login sign in wrong account"
+    },
+    {
+      "id": "password",
+      "cat": "accounts",
+      "title": "Forgotten school password",
+      "problem": "The student cannot sign in.",
+      "steps": [
+        "Check for accidental Caps Lock or an incorrect keyboard layout.",
+        "Have the student verify their school email address.",
+        "Use the school’s documented password reset or help desk process.",
+        "After a reset, let the student sign in privately and confirm access."
+      ],
+      "check": "The student can sign in without sharing credentials with anyone.",
+      "escalate": "Contact school staff if recovery is disabled. Never send passwords or verification codes in email or support messages.",
+      "source": "https://support.google.com/edu/classroom/",
+      "keywords": "credentials locked out"
+    },
+    {
+      "id": "guardians",
+      "cat": "accounts",
+      "title": "Understand guardian email summaries",
+      "problem": "A parent wants to see missing and upcoming schoolwork.",
+      "steps": [
+        "Ask a teacher or school office whether Classroom guardian summaries are enabled.",
+        "Accept the invitation sent to your authorized email address.",
+        "Choose the available summary frequency and check spam if messages are missing.",
+        "Use the school-designated grade portal for grades; summaries are not report cards."
+      ],
+      "check": "You receive a summary when there is reportable class activity.",
+      "escalate": "Guardian preview links depend on the school’s edition and settings. Ask staff about access; do not assume every school offers the same features.",
+      "source": "https://support.google.com/edu/classroom/answer/6386354",
+      "keywords": "parent portal email grades invite"
+    },
+    {
+      "id": "managed",
+      "cat": "accounts",
+      "title": "School restrictions and blocked websites",
+      "problem": "A website or setting is blocked by school policy.",
+      "steps": [
+        "Read the message to distinguish a blocked site from a network failure.",
+        "Check whether the teacher provided a different approved link.",
+        "Ask the teacher if access is necessary for the assignment.",
+        "Send the site address and error wording through the approved support channel."
+      ],
+      "check": "The teacher supplies an approved alternative or IT resolves authorized access.",
+      "escalate": "Do not use a VPN, proxy, extension, alternate account or reset to bypass controls.",
+      "source": "https://support.google.com/chromebook/answer/15470698",
+      "keywords": "filter blocked administrator policy"
+    },
+    {
+      "id": "find-work",
+      "cat": "classroom",
+      "title": "Find assignments in Google Classroom",
+      "problem": "A student cannot find what they are supposed to do.",
+      "steps": [
+        "Have the student open Classroom with their school account.",
+        "Choose the correct class and open Classwork.",
+        "Find the assignment under its topic or use the student’s work list.",
+        "Open it and read the instructions, attached resources and due date together."
+      ],
+      "check": "The student can explain the task and where to start.",
+      "escalate": "If an assignment is absent or inaccessible, ask the teacher for its exact title and location.",
+      "source": "https://support.google.com/edu/classroom/answer/6020284",
+      "keywords": "homework due date stream classwork"
+    },
+    {
+      "id": "missing",
+      "cat": "classroom",
+      "title": "Understand missing and late work",
+      "problem": "A student says their work is done but Classroom shows it as missing.",
+      "steps": [
+        "Open the assignment in the student’s Classroom view.",
+        "Compare the due date and current submission status.",
+        "Check that the required attachment or response is actually present.",
+        "If ready, follow the teacher’s instructions to submit; verify the status afterward."
+      ],
+      "check": "The intended work is submitted or the teacher clarifies its status.",
+      "escalate": "The teacher determines late-work and correction policies. A missing flag alone does not prove the student did no work.",
+      "source": "https://support.google.com/edu/classroom/answer/6020284",
+      "keywords": "overdue missing grades turn in"
+    },
+    {
+      "id": "turn-in",
+      "cat": "classroom",
+      "title": "Attach and turn in an assignment",
+      "problem": "A finished file needs to be submitted to the teacher.",
+      "steps": [
+        "Open the assignment and read the submission requirements.",
+        "Use the attachment control to select the required file, or open the teacher-provided document.",
+        "Check the file name and preview the correct version.",
+        "Select Turn in when ready and confirm if prompted; verify the displayed status."
+      ],
+      "check": "The assignment is shown as turned in, with the intended attachment.",
+      "escalate": "If the submission fails, preserve the file and tell the teacher the error. Some assignments use a different submission workflow.",
+      "source": "https://support.google.com/edu/classroom/answer/6020285",
+      "keywords": "submit upload homework"
+    },
+    {
+      "id": "returned",
+      "cat": "classroom",
+      "title": "Read feedback and revise returned work",
+      "problem": "A teacher returned an assignment or requested a correction.",
+      "steps": [
+        "Open the returned assignment and read teacher comments and rubric feedback.",
+        "Have the student identify one change to make.",
+        "Follow the teacher’s correction instructions and edit the appropriate copy.",
+        "Submit again only when the teacher permits resubmission; confirm the status."
+      ],
+      "check": "The student can identify what changed and why.",
+      "escalate": "If the file is read-only or correction eligibility is unclear, ask the teacher before making another copy.",
+      "source": "https://support.google.com/edu/classroom/answer/6020285",
+      "keywords": "resubmit redo feedback rubric unsubmit"
+    },
+    {
+      "id": "submission-error",
+      "cat": "classroom",
+      "title": "Fix an assignment submission error",
+      "problem": "The Turn in action fails or an attachment cannot be added.",
+      "steps": [
+        "Record the exact error without exposing private data.",
+        "Check the internet connection and correct school account.",
+        "Confirm the required file is saved and opens correctly.",
+        "Try once more after the connection is stable; preserve the file if it still fails."
+      ],
+      "check": "The status confirms submission, or the teacher has been notified of the problem.",
+      "escalate": "Contact the teacher promptly with the assignment name, time and error. Do not repeatedly delete or replace work.",
+      "source": "https://support.google.com/edu/classroom/answer/6315899",
+      "keywords": "could not attach error upload fail"
+    },
+    {
+      "id": "drive-find",
+      "cat": "files",
+      "title": "Find a document in Google Drive",
+      "problem": "A student cannot locate a cloud document.",
+      "steps": [
+        "Open Drive using the correct school account.",
+        "Search for part of the file name or check Recent.",
+        "Check My Drive and Shared with me as appropriate.",
+        "Open the file and confirm its contents and owner before editing."
+      ],
+      "check": "The correct document opens and its name is known.",
+      "escalate": "If you cannot locate a shared file, ask the owner or teacher for the authorized link.",
+      "source": "https://support.google.com/drive/",
+      "keywords": "lost document search folder"
+    },
+    {
+      "id": "downloads",
+      "cat": "files",
+      "title": "Find a downloaded file",
+      "problem": "A PDF, image or exported assignment seems to have disappeared.",
+      "steps": [
+        "Open the Chromebook Files app from the launcher.",
+        "Look in Downloads under My files, or the location selected when saving.",
+        "Sort or search by name and inspect the file extension.",
+        "Open the file to confirm it is the one you need."
+      ],
+      "check": "You know the file name and whether it is local or in Drive.",
+      "escalate": "If the file was saved on another device, check that device or an approved backup. Local Downloads do not automatically appear in Drive.",
+      "source": "https://support.google.com/chromebook/answer/1700055",
+      "keywords": "png jpg pdf local storage"
+    },
+    {
+      "id": "upload",
+      "cat": "files",
+      "title": "Upload a local file to Drive",
+      "problem": "A downloaded image or document needs a cloud copy.",
+      "steps": [
+        "Open Drive under the student’s school account.",
+        "Choose the approved destination folder.",
+        "Use New and File upload; choose the intended local file.",
+        "Wait for the upload to complete and open the cloud copy to verify it."
+      ],
+      "check": "The file opens from the intended Drive folder.",
+      "escalate": "If upload is blocked, check the school’s storage policy and internet connection. Keep the original until the copy is verified.",
+      "source": "https://support.google.com/drive/",
+      "keywords": "backup cloud export"
+    },
+    {
+      "id": "share",
+      "cat": "files",
+      "title": "Fix a permission or access denied message",
+      "problem": "A teacher or student cannot open a shared link.",
+      "steps": [
+        "Verify which school account is active and who owns the file.",
+        "If you are the owner and the teacher requests access, open the Share settings.",
+        "Choose the intended authorized recipient and only the needed access level.",
+        "If you are not the owner, use Request access or ask the teacher for an authorized copy."
+      ],
+      "check": "The intended recipient can open the file with appropriate permissions.",
+      "escalate": "School restrictions may prevent external sharing. Do not make student work public just to fix access.",
+      "source": "https://support.google.com/drive/answer/7166529",
+      "keywords": "viewer editor request access link"
+    },
+    {
+      "id": "formats",
+      "cat": "files",
+      "title": "Understand PDF, PNG, JPG and project files",
+      "problem": "A teacher asks for an exported image or PDF rather than the editable file.",
+      "steps": [
+        "Read the requested file type in the assignment instructions.",
+        "Keep the editable original before exporting a separate copy.",
+        "Use the app’s export or download command for the required format.",
+        "Open the exported file and verify its appearance before attaching it."
+      ],
+      "check": "The editable original and the required export are both preserved.",
+      "escalate": "Renaming a file extension does not convert the file. Ask the teacher if the required format is unavailable.",
+      "source": "https://support.google.com/chromebook/answer/1700055",
+      "keywords": "photoshop illustrator psd ai jpeg export"
+    },
+    {
+      "id": "offline",
+      "cat": "files",
+      "title": "Prepare for offline schoolwork",
+      "problem": "Internet access may be unavailable later.",
+      "steps": [
+        "While online, ask whether the school allows offline work in Drive.",
+        "For a supported document, enable offline availability if the option is permitted.",
+        "Open the document before leaving Wi-Fi and check that it is available.",
+        "After reconnecting, wait for changes to sync and submit through Classroom."
+      ],
+      "check": "The work opens offline and the latest version syncs when reconnected.",
+      "escalate": "Not every file or assignment works offline. Ask the teacher for an alternative if offline access is unavailable.",
+      "source": "https://support.google.com/docs/answer/6388102",
+      "keywords": "no internet sync docs sheets slides"
+    },
+    {
+      "id": "screenshot",
+      "cat": "skills",
+      "title": "Take a Chromebook screenshot",
+      "problem": "A student needs to show progress or document an error.",
+      "steps": [
+        "Open the screen capture control using the screenshot key if present, or Ctrl + Shift + Show windows.",
+        "Choose full screen, window or selected area as needed.",
+        "Capture only the relevant area and locate the resulting file in Files.",
+        "Review the image for private information before sharing it with authorized staff."
+      ],
+      "check": "The screenshot is readable and includes only the needed information.",
+      "escalate": "If the shortcut differs on the device, use the Chromebook Help page. Never capture passwords or another student’s records.",
+      "source": "https://support.google.com/chromebook/answer/10474268",
+      "keywords": "screen capture proof progress"
+    },
+    {
+      "id": "shortcuts",
+      "cat": "skills",
+      "title": "Useful keyboard shortcuts",
+      "problem": "Common editing and browsing tasks feel slow.",
+      "steps": [
+        "Select text before using Ctrl + C to copy, then Ctrl + V to paste it in the right place.",
+        "Use Ctrl + Z to undo a recent edit when supported.",
+        "Use Ctrl + F to find a word on a page.",
+        "Practice Ctrl + plus and Ctrl + minus to adjust browser zoom; Ctrl + 0 resets zoom."
+      ],
+      "check": "The student can choose a shortcut and explain what it does.",
+      "escalate": "Some apps override shortcuts. Avoid pasting private information into public websites.",
+      "source": "https://support.google.com/chromebook/answer/183101",
+      "keywords": "copy paste undo zoom keyboard"
+    },
+    {
+      "id": "accessibility",
+      "cat": "skills",
+      "title": "Make the screen easier to read or use",
+      "problem": "Text is too small or reading and navigating the device is difficult.",
+      "steps": [
+        "Open the Chromebook settings and find Accessibility.",
+        "Explore approved display, magnification or reading support options with the student.",
+        "Try one setting at a time and note whether it improves access.",
+        "Ask school staff about tools recommended for the student and how to keep settings consistent."
+      ],
+      "check": "The student can comfortably read or navigate the required task.",
+      "escalate": "Do not change established assistive settings without discussing it with the student and relevant staff.",
+      "source": "https://support.google.com/chromebook/answer/177893",
+      "keywords": "large text screen reader assistive"
+    },
+    {
+      "id": "tabs",
+      "cat": "skills",
+      "title": "Manage browser tabs and windows",
+      "problem": "The student has too many tabs or loses the assignment page.",
+      "steps": [
+        "Keep the current assignment and necessary resources open.",
+        "Close unrelated tabs after saving their work.",
+        "Use Ctrl + Tab to move between tabs.",
+        "If a tab was closed accidentally, try Ctrl + Shift + T to reopen it, unless doing so exposes private browsing activity."
+      ],
+      "check": "The student can find the assignment and resources without searching from scratch.",
+      "escalate": "If tabs reopen unexpectedly or browser behavior is restricted, ask school IT.",
+      "source": "https://support.google.com/chromebook/answer/183101",
+      "keywords": "chrome tab multitasking"
+    },
+    {
+      "id": "report",
+      "cat": "help",
+      "title": "Write a useful technology help request",
+      "problem": "The issue remains after safe basic checks.",
+      "steps": [
+        "Write the task and app name, not the student’s private details.",
+        "Note what happened, the exact error and approximately when it occurred.",
+        "List the safe steps already tried and whether another approved device or site works.",
+        "Send it through the school’s authorized support channel; attach a redacted screenshot if needed."
+      ],
+      "check": "Staff have enough information to reproduce or investigate the problem.",
+      "escalate": "Do not include passwords, verification codes, private documents or other students’ information.",
+      "source": "https://support.google.com/chromebook/answer/4514391",
+      "keywords": "contact teacher help desk ticket"
+    },
+    {
+      "id": "damage",
+      "cat": "help",
+      "title": "Report a damaged school device",
+      "problem": "A school Chromebook is cracked, wet or physically damaged.",
+      "steps": [
+        "Stop using the device if it appears unsafe.",
+        "Unplug it if you can do so safely; do not charge a wet or damaged device.",
+        "Tell the school what happened and follow the school’s equipment reporting procedure.",
+        "Keep the device and accessories available for authorized staff."
+      ],
+      "check": "School staff know about the damage and provide next steps.",
+      "escalate": "Do not open, repair or reset school hardware yourself. For smoke, fire or immediate danger, move away and seek emergency help.",
+      "source": "https://support.google.com/chromebook/answer/4514391",
+      "keywords": "broken screen liquid spill repair"
+    },
+    {
+      "id": "connection",
+      "cat": "help",
+      "title": "Is it the internet or the school website?",
+      "problem": "One page will not load and you are not sure why.",
+      "steps": [
+        "Check Wi-Fi and try a second familiar, approved website.",
+        "If all websites fail, try another household device on the same network.",
+        "If only the school site fails, note the address and error; try again after a short interval.",
+        "Report persistent problems to the teacher or IT with the results."
+      ],
+      "check": "You can describe whether the problem affects one site, one device or the whole network.",
+      "escalate": "Avoid disabling school protections or clearing all browser data as a first step.",
+      "source": "https://support.google.com/chromebook/answer/6318213",
+      "keywords": "offline outage network troubleshoot"
+    }
+  ],
+  "simulations": [
+    {
+      "id": "practice-classroom",
+      "title": "Find and submit schoolwork",
+      "area": "Classroom practice",
+      "intro": "A fictional student has finished a science assignment. Find it, attach the correct work, and confirm submission.",
+      "stages": [
+        [
+          "Classroom • Demo account",
+          "Which class contains the science assignment?",
+          [
+            "Math 6",
+            "Science 6",
+            "Technology 6"
+          ],
+          1,
+          "Choose Science 6 to find its assignment."
+        ],
+        [
+          "Science 6 • Stream",
+          "Find the list of assignments.",
+          [
+            "Classwork",
+            "People",
+            "Class announcement"
+          ],
+          0,
+          "Classwork is where the teacher organizes assignments."
+        ],
+        [
+          "Classwork • Science 6",
+          "Open the assignment you need to submit.",
+          [
+            "Weather reading — turned in",
+            "Rock cycle diagram — due Friday",
+            "Lab safety — returned"
+          ],
+          1,
+          "The rock cycle diagram is the unfinished submission."
+        ],
+        [
+          "Rock cycle diagram • Your work",
+          "The instructions require a PNG diagram. Attach the finished file.",
+          [
+            "Add rock-cycle-draft.txt",
+            "Add rock-cycle-final.png",
+            "Add random-photo.jpg"
+          ],
+          1,
+          "Match the filename and required format before submitting."
+        ],
+        [
+          "Your work • rock-cycle-final.png",
+          "The correct file is attached. What completes the submission?",
+          [
+            "Close tab",
+            "Turn in",
+            "Remove attachment"
+          ],
+          1,
+          "Attaching alone is not the same as turning in."
+        ],
+        [
+          "Confirm submission",
+          "One file is ready. Finish the simulated submission.",
+          [
+            "Cancel",
+            "Confirm Turn in"
+          ],
+          1,
+          "Confirm when the file and assignment are correct."
+        ]
+      ],
+      "done": "Status: Turned in • rock-cycle-final.png. In real Classroom, verify the actual status and follow teacher instructions."
+    },
+    {
+      "id": "practice-drive",
+      "title": "Fix a file access problem",
+      "area": "Drive practice",
+      "intro": "A fictional teacher cannot open a student-owned file. Practice using restricted sharing.",
+      "stages": [
+        [
+          "Drive • Demo account",
+          "Locate the assignment file.",
+          [
+            "Science diagram.pdf",
+            "Vacation picture.jpg",
+            "Math notes.txt"
+          ],
+          0,
+          "Choose the requested document, not an unrelated file."
+        ],
+        [
+          "Science diagram.pdf",
+          "The teacher requested read-only access. Open the sharing controls.",
+          [
+            "Delete",
+            "Share",
+            "Rename"
+          ],
+          1,
+          "Use Share to manage who can access the file."
+        ],
+        [
+          "Sharing • Restricted",
+          "Choose the intended recipient.",
+          [
+            "Anyone with the link",
+            "Add fictional teacher",
+            "Publish publicly"
+          ],
+          1,
+          "Share with the authorized teacher, not everyone."
+        ],
+        [
+          "Fictional teacher • Access level",
+          "The teacher needs to view the file only.",
+          [
+            "Editor",
+            "Viewer",
+            "Public"
+          ],
+          1,
+          "Viewer is sufficient when editing is not required."
+        ],
+        [
+          "Review sharing",
+          "Confirm the restricted recipient and role.",
+          [
+            "Send simulated invitation",
+            "Make public instead"
+          ],
+          0,
+          "Keep access limited to the intended person."
+        ]
+      ],
+      "done": "Sharing practice complete: fictional teacher — Viewer. Real sharing depends on school permissions."
+    },
+    {
+      "id": "practice-files",
+      "title": "Find an exported assignment",
+      "area": "Files practice",
+      "intro": "A fictional student exported a poster and needs to locate the PNG file.",
+      "stages": [
+        [
+          "Chromebook launcher",
+          "Open the tool for browsing files on this device.",
+          [
+            "Files",
+            "Calculator",
+            "Camera"
+          ],
+          0,
+          "Use the Files app to browse local and cloud locations."
+        ],
+        [
+          "Files • Locations",
+          "The poster was downloaded on this Chromebook.",
+          [
+            "My Drive",
+            "Downloads",
+            "Recent websites"
+          ],
+          1,
+          "Downloads is a common default location for downloaded files."
+        ],
+        [
+          "Downloads • Fictional files",
+          "The teacher asks for the final PNG image.",
+          [
+            "poster.psd",
+            "poster-final.png",
+            "poster-notes.txt"
+          ],
+          1,
+          "The PNG is the requested export. Keep the editable original too."
+        ],
+        [
+          "Preview • poster-final.png",
+          "You can see the finished poster. What is the next safe step?",
+          [
+            "Delete the original",
+            "Rename PNG to PSD",
+            "Keep both and attach the PNG to the assignment"
+          ],
+          2,
+          "Keep the original and attach the correct export."
+        ]
+      ],
+      "done": "File located and checked. The original and exported copy are both preserved."
+    },
+    {
+      "id": "practice-wifi",
+      "title": "Reconnect a Chromebook",
+      "area": "Device practice",
+      "intro": "A fictional Chromebook is offline. Practice the basic connection checks.",
+      "stages": [
+        [
+          "Desktop • Offline",
+          "Where do you open network controls?",
+          [
+            "Time / quick settings",
+            "Downloads",
+            "Classroom"
+          ],
+          0,
+          "The lower-right quick settings area contains network controls."
+        ],
+        [
+          "Quick settings • Wi-Fi off",
+          "What should you do first?",
+          [
+            "Factory reset",
+            "Turn Wi-Fi on",
+            "Delete school account"
+          ],
+          1,
+          "Start with the reversible Wi-Fi setting."
+        ],
+        [
+          "Available networks",
+          "Choose the household’s authorized network.",
+          [
+            "Unknown-Free-WiFi",
+            "Demo Home Network",
+            "Random public hotspot"
+          ],
+          1,
+          "Use the known trusted household network."
+        ],
+        [
+          "Demo Home Network • Connected",
+          "Check that the connection actually works.",
+          [
+            "Open a familiar school site",
+            "Disable school filtering",
+            "Change random settings"
+          ],
+          0,
+          "Test an approved site to confirm connectivity."
+        ]
+      ],
+      "done": "Simulated connection restored. If a real device still fails, contact school technology support."
+    }
+  ]
+}

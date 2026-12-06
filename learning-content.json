@@ -1,0 +1,913 @@
+{
+  "guides": [
+    {
+      "id": "number-sense",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Make numbers make sense",
+      "min": 1,
+      "max": 5,
+      "problem": "My child guesses instead of understanding the numbers.",
+      "steps": [
+        "Build the number with objects or drawings.",
+        "Group objects into tens and ones.",
+        "Ask for another representation of the same number."
+      ],
+      "example": "34 is 3 tens and 4 ones. It can also be 2 tens and 14 ones.",
+      "ask": "How do you know those are the same amount?",
+      "avoid": "Do not insist on speed before understanding.",
+      "check": "Your child can explain the value of each digit.",
+      "links": [
+        "beadworks",
+        "addition-subtraction-battleship"
+      ]
+    },
+    {
+      "id": "facts",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Practice multiplication without pressure",
+      "min": 3,
+      "max": 8,
+      "problem": "My child forgets multiplication facts.",
+      "steps": [
+        "Choose one small fact family.",
+        "Use equal groups or a known fact to build an unfamiliar fact.",
+        "Return to missed facts on another day."
+      ],
+      "example": "7 × 6 = 5 × 6 + 2 × 6 = 30 + 12 = 42.",
+      "ask": "Which fact do you already know that could help?",
+      "avoid": "Avoid turning every practice into a timed test.",
+      "check": "Your child can solve and explain a fact without guessing.",
+      "links": [
+        "multiplication-battleship",
+        "line-multiplication-lab"
+      ]
+    },
+    {
+      "id": "fractions",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Understand fractions visually",
+      "min": 3,
+      "max": 8,
+      "problem": "Fractions and different denominators are confusing.",
+      "steps": [
+        "Draw equal-sized wholes divided into equal parts.",
+        "Shade the fractions and compare their sizes.",
+        "For addition, find equal-sized pieces before combining."
+      ],
+      "example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+      "ask": "Why do we need pieces of the same size?",
+      "avoid": "Do not add the denominators or compare pieces from different-sized wholes.",
+      "check": "Your child can draw and explain the result.",
+      "links": [
+        "math-maze-adventures",
+        "learning-highway"
+      ]
+    },
+    {
+      "id": "integers",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Work with negative numbers",
+      "min": 5,
+      "max": 9,
+      "problem": "My child gets confused by signs.",
+      "steps": [
+        "Draw a number line including zero.",
+        "Represent positive changes as movement right and negative changes left.",
+        "Have your child predict the direction before calculating."
+      ],
+      "example": "Start at −3, add 5, move right five units to 2.",
+      "ask": "Where do you start and which direction should you move?",
+      "avoid": "Avoid treating a minus sign as always meaning move left; subtraction and negative values differ.",
+      "check": "Your child can explain a calculation using movement.",
+      "links": [
+        "learning-highway"
+      ]
+    },
+    {
+      "id": "equations",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Solve for an unknown x",
+      "min": 6,
+      "max": 12,
+      "problem": "My child is stuck on equations such as 5x + 7 = 12.",
+      "steps": [
+        "Treat both sides as equal quantities.",
+        "Undo addition or subtraction on both sides.",
+        "Undo multiplication or division, then substitute the answer to check."
+      ],
+      "example": "5x + 7 = 12 → 5x = 5 → x = 1. Check: 5(1) + 7 = 12.",
+      "ask": "What could you do to both sides to keep them equal?",
+      "avoid": "Avoid saying terms magically jump across the equals sign.",
+      "check": "Your child explains why each operation preserves equality.",
+      "links": [
+        "math-maze-adventures"
+      ]
+    },
+    {
+      "id": "word-problems",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Break down word problems",
+      "min": 3,
+      "max": 12,
+      "problem": "My child does not know which operation to use.",
+      "steps": [
+        "Read the problem and identify the unknown.",
+        "Draw a diagram or table with quantities and units.",
+        "Estimate, calculate and check whether the result makes sense."
+      ],
+      "example": "Three bags hold 8 apples each. If 5 are eaten, 3 × 8 − 5 = 19 apples remain.",
+      "ask": "What does each number represent?",
+      "avoid": "Do not choose an operation based only on a keyword.",
+      "check": "Your child can describe the situation and justify the operation.",
+      "links": [
+        "math-maze-adventures",
+        "mathdrop-four"
+      ]
+    },
+    {
+      "id": "reading-main",
+      "section": "homework-help",
+      "cat": "reading",
+      "title": "Find the main idea",
+      "min": 1,
+      "max": 12,
+      "problem": "My child reads the words but cannot explain the passage.",
+      "steps": [
+        "Read one short section together.",
+        "Ask for a one-sentence summary in the child’s own words.",
+        "Locate a detail that supports the summary."
+      ],
+      "example": "A paragraph about how bees carry pollen between flowers has a main idea of pollination, not simply bees.",
+      "ask": "What is the author mostly trying to tell us?",
+      "avoid": "Avoid supplying the summary before the child tries.",
+      "check": "The summary captures the central point, not just a detail.",
+      "links": [
+        "mystery-detectives",
+        "ascendant-reader"
+      ]
+    },
+    {
+      "id": "inference",
+      "section": "homework-help",
+      "cat": "reading",
+      "title": "Make inferences from clues",
+      "min": 3,
+      "max": 12,
+      "problem": "My child guesses at answers to reading questions.",
+      "steps": [
+        "Identify what the text states directly.",
+        "Combine a specific clue with relevant background knowledge.",
+        "Check for a different reasonable explanation."
+      ],
+      "example": "Mia carries a wet umbrella into the room. It may have been raining, but the text does not prove it.",
+      "ask": "What clue supports your idea? What else could explain it?",
+      "avoid": "Do not treat an inference as a proven fact.",
+      "check": "Your child distinguishes evidence from an interpretation.",
+      "links": [
+        "mystery-detectives"
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "section": "homework-help",
+      "cat": "reading",
+      "title": "Learn unfamiliar vocabulary",
+      "min": 1,
+      "max": 12,
+      "problem": "My child skips difficult words.",
+      "steps": [
+        "Read the surrounding sentence for clues.",
+        "Check the meaning in an appropriate dictionary.",
+        "Use the word in a new sentence and revisit it later."
+      ],
+      "example": "In “The fragile glass cracked,” fragile means easily broken.",
+      "ask": "What clues helped you work out the meaning?",
+      "avoid": "Avoid memorizing an isolated definition without context.",
+      "check": "Your child can use the word accurately in a different context.",
+      "links": [
+        "valley-word-quest",
+        "crossy-words"
+      ]
+    },
+    {
+      "id": "evidence-writing",
+      "section": "homework-help",
+      "cat": "writing",
+      "title": "Write an evidence-based answer",
+      "min": 4,
+      "max": 12,
+      "problem": "My child answers a question but does not explain or cite evidence.",
+      "steps": [
+        "Read the question and identify what it asks.",
+        "Write an answer and select a relevant detail from the text.",
+        "Explain how the detail supports the answer, following the teacher’s required format."
+      ],
+      "example": "Claim: The character is prepared. Evidence: She packs a map and water. Reasoning: These items help her navigate and stay hydrated.",
+      "ask": "How does that evidence actually support your answer?",
+      "avoid": "Do not write the paragraph for the student. RACES, RACECES and other formats vary by classroom.",
+      "check": "The response answers the question and connects evidence to reasoning.",
+      "links": [
+        "ela-writing-workshop"
+      ]
+    },
+    {
+      "id": "paragraphs",
+      "section": "homework-help",
+      "cat": "writing",
+      "title": "Plan and revise a paragraph",
+      "min": 3,
+      "max": 12,
+      "problem": "My child struggles to start or improve a paragraph.",
+      "steps": [
+        "Say the main idea aloud before writing.",
+        "List supporting details and arrange them logically.",
+        "Read the draft aloud, improve meaning, then edit conventions."
+      ],
+      "example": "For a paragraph about a favorite activity, explain what it is, give a specific example and say why it matters.",
+      "ask": "Which sentence best explains your main point?",
+      "avoid": "Avoid correcting every spelling mistake while the first ideas are forming.",
+      "check": "The child can identify one meaningful improvement they made.",
+      "links": [
+        "ela-writing-workshop",
+        "grammar-kingdom-sentence-siege"
+      ]
+    },
+    {
+      "id": "grammar",
+      "section": "homework-help",
+      "cat": "writing",
+      "title": "Help with grammar and sentence structure",
+      "min": 3,
+      "max": 12,
+      "problem": "My child writes fragments or run-on sentences.",
+      "steps": [
+        "Read one sentence aloud and identify who or what it is about.",
+        "Find the action or state of being and check for a complete thought.",
+        "Split or join ideas as appropriate, then reread."
+      ],
+      "example": "Fragment: Because the rain stopped. Complete: We went outside because the rain stopped.",
+      "ask": "Does this sentence express a complete idea?",
+      "avoid": "Avoid marking every long sentence as a run-on; structure matters.",
+      "check": "The student can explain the revision.",
+      "links": [
+        "crossy-words",
+        "grammar-kingdom-sentence-siege"
+      ]
+    },
+    {
+      "id": "science-variables",
+      "section": "homework-help",
+      "cat": "science",
+      "title": "Understand variables and fair tests",
+      "min": 5,
+      "max": 12,
+      "problem": "My child cannot identify what changes in an experiment.",
+      "steps": [
+        "Identify the factor intentionally changed (independent variable).",
+        "Identify the measured outcome (dependent variable).",
+        "Keep other relevant conditions as consistent as practical."
+      ],
+      "example": "Compare plant growth under different light durations using similar plants, water and soil. Measure height change.",
+      "ask": "What are we changing, measuring and keeping the same?",
+      "avoid": "Do not change multiple factors and assume one caused the result.",
+      "check": "Your child labels the variables and explains a fair comparison.",
+      "links": [
+        "science-investigation-lab",
+        "bridge-builder-challenge"
+      ]
+    },
+    {
+      "id": "science-cer",
+      "section": "homework-help",
+      "cat": "science",
+      "title": "Use claim, evidence and reasoning",
+      "min": 5,
+      "max": 12,
+      "problem": "My child reports results but cannot explain what they mean.",
+      "steps": [
+        "State a claim that answers the investigation question.",
+        "Choose relevant data, including units where applicable.",
+        "Use a scientific idea to explain why the data support the claim and note limitations."
+      ],
+      "example": "A model bridge holds 8 blocks after a redesign versus 5 before; repeated tests under comparable conditions would strengthen the comparison.",
+      "ask": "What do the measurements show, and why might that happen?",
+      "avoid": "Avoid presenting a single trial as absolute proof.",
+      "check": "The claim, data and scientific explanation are distinct.",
+      "links": [
+        "science-investigation-lab",
+        "csi-naches"
+      ]
+    },
+    {
+      "id": "history-sources",
+      "section": "homework-help",
+      "cat": "social",
+      "title": "Compare history and geography sources",
+      "min": 4,
+      "max": 12,
+      "problem": "My child repeats facts without considering the source.",
+      "steps": [
+        "Identify who created the source, when and why.",
+        "Compare the source with another account or map.",
+        "Distinguish direct evidence from an interpretation."
+      ],
+      "example": "Compare two maps from different years and note what changed, what stayed the same and what each map leaves out.",
+      "ask": "What could this source tell us, and what can it not tell us?",
+      "avoid": "Avoid assuming every source or map has the same purpose.",
+      "check": "Your child can explain one difference using evidence.",
+      "links": [
+        "valley-geography-quest",
+        "naches-knowledge-showdown"
+      ]
+    },
+    {
+      "id": "stuck",
+      "section": "homework-help",
+      "cat": "support",
+      "title": "Help when you do not know the answer",
+      "min": 1,
+      "max": 12,
+      "problem": "I do not remember this topic or the school teaches it differently.",
+      "steps": [
+        "Ask the child to show the instructions and one classroom example.",
+        "Try a similar easier problem rather than completing the assigned one.",
+        "Record the exact point of confusion for the teacher."
+      ],
+      "example": "Instead of solving the assigned fraction problem, use a separate example with small denominators.",
+      "ask": "What have you already tried? Where did it stop making sense?",
+      "avoid": "Do not replace the teacher’s requested method or pretend to understand.",
+      "check": "The child can describe a next step or a specific question for the teacher.",
+      "links": [
+        "techguide"
+      ]
+    },
+    {
+      "id": "start-routine",
+      "section": "study-skills",
+      "cat": "routine",
+      "title": "Make starting homework easier",
+      "min": 1,
+      "max": 12,
+      "problem": "Homework takes longer to start than to finish.",
+      "steps": [
+        "Agree on a predictable time and accessible workspace.",
+        "Gather supplies and choose one clear first action.",
+        "Check in briefly after a short work period."
+      ],
+      "example": "Open the assignment, read its directions and write the first line of notes.",
+      "ask": "What is the smallest step you can start right now?",
+      "avoid": "Avoid demanding a perfect routine immediately.",
+      "check": "The child begins with less prompting over time.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "missing-work",
+      "section": "study-skills",
+      "cat": "planning",
+      "title": "Recover from missing assignments",
+      "min": 4,
+      "max": 12,
+      "problem": "The list of missing work feels overwhelming.",
+      "steps": [
+        "Use the school’s official assignment or grade view with authorized access.",
+        "Confirm which work can still be submitted and prioritize with the teacher’s guidance.",
+        "Break the first accepted assignment into a short next action."
+      ],
+      "example": "Ask whether a missing lab can still be completed, then gather the worksheet and complete the first section.",
+      "ask": "Which assignment is still accepted, and what is its next step?",
+      "avoid": "Avoid assuming every missing item is eligible for late credit or corrections.",
+      "check": "There is a realistic list of accepted work and next actions.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "long-project",
+      "section": "study-skills",
+      "cat": "planning",
+      "title": "Break a long project into checkpoints",
+      "min": 4,
+      "max": 12,
+      "problem": "A project is due in two weeks but nothing has started.",
+      "steps": [
+        "Read the rubric and write down the final due date.",
+        "Work backward to set planning, draft, revision and submission checkpoints.",
+        "Review progress at each checkpoint and adjust."
+      ],
+      "example": "A Friday project might have research Monday, draft Wednesday, revision Thursday and submission Friday.",
+      "ask": "What would show you are on track by the next checkpoint?",
+      "avoid": "Avoid treating the due date as the start date.",
+      "check": "The child can explain the next milestone and show evidence of progress.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "weekly-planning",
+      "section": "study-skills",
+      "cat": "planning",
+      "title": "Make a weekly schoolwork plan",
+      "min": 4,
+      "max": 12,
+      "problem": "Activities and deadlines keep surprising us.",
+      "steps": [
+        "Review due dates and commitments at the start of the week.",
+        "Choose realistic work blocks and allow extra time for difficult tasks.",
+        "Revisit the plan each evening and adjust as needed."
+      ],
+      "example": "If a match is Thursday, plan a project draft for Tuesday and revision for Wednesday.",
+      "ask": "Which evening is busiest, and what can you start before it?",
+      "avoid": "Avoid packing every spare minute with schoolwork.",
+      "check": "The child knows the next two deadlines and when to work on them.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "recall",
+      "section": "study-skills",
+      "cat": "study",
+      "title": "Practice remembering, not just rereading",
+      "min": 3,
+      "max": 12,
+      "problem": "My child reads notes repeatedly but forgets the material.",
+      "steps": [
+        "Read a small section and close the notes.",
+        "Explain the key idea or answer a question from memory.",
+        "Check against the notes, correct misunderstandings and try again later."
+      ],
+      "example": "After studying the water cycle, sketch it from memory and then check the labels.",
+      "ask": "What can you explain without looking?",
+      "avoid": "Avoid turning recall practice into a high-pressure grade.",
+      "check": "The child identifies what they know and what still needs review.",
+      "links": [
+        "naches-knowledge-showdown"
+      ]
+    },
+    {
+      "id": "spacing",
+      "section": "study-skills",
+      "cat": "study",
+      "title": "Spread study across several days",
+      "min": 3,
+      "max": 12,
+      "problem": "My child crams everything the night before a test.",
+      "steps": [
+        "Divide the topics into manageable chunks.",
+        "Schedule brief reviews on several days.",
+        "Revisit errors and mix older material with newer material."
+      ],
+      "example": "For Friday’s quiz, recall vocabulary Monday, practice Tuesday, review errors Thursday.",
+      "ask": "Which idea from yesterday can you still explain today?",
+      "avoid": "Avoid trying to memorize the entire unit at once.",
+      "check": "The child has practiced recalling key ideas on more than one day.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "test-prep",
+      "section": "study-skills",
+      "cat": "study",
+      "title": "Prepare for a test with a practice plan",
+      "min": 4,
+      "max": 12,
+      "problem": "My child does not know what to study.",
+      "steps": [
+        "Use the teacher’s study guide or learning targets.",
+        "Try a small mix of sample questions without notes first.",
+        "Sort errors by topic and review the ones that need work."
+      ],
+      "example": "If fractions are accurate but equations are not, spend the next practice block on equations.",
+      "ask": "What type of question was hard, and why?",
+      "avoid": "Avoid using real test answers or assuming a game score equals mastery.",
+      "check": "The child can name a strength and a topic to review.",
+      "links": [
+        "math-maze-adventures",
+        "naches-knowledge-showdown"
+      ]
+    },
+    {
+      "id": "focus",
+      "section": "study-skills",
+      "cat": "routine",
+      "title": "Reduce distractions during a work block",
+      "min": 1,
+      "max": 12,
+      "problem": "Notifications or other tabs interrupt homework.",
+      "steps": [
+        "Choose one task and agree on a short, manageable work period.",
+        "Silence nonessential notifications and close unrelated tabs while preserving required access.",
+        "Take a brief break and reassess what is needed."
+      ],
+      "example": "Try 10 minutes of writing with one assignment tab, followed by a stretch break.",
+      "ask": "What is one distraction we can reduce without making work harder?",
+      "avoid": "Avoid removing assistive technology or needed communication supports.",
+      "check": "The child can identify a helpful adjustment and complete a small task.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "independence",
+      "section": "study-skills",
+      "cat": "routine",
+      "title": "Build independence without taking over",
+      "min": 1,
+      "max": 12,
+      "problem": "My child waits for me to tell them every step.",
+      "steps": [
+        "Model one example and name your thinking.",
+        "Let the child try a similar task with a prompt if needed.",
+        "Reduce prompting when the child is ready and acknowledge their strategy."
+      ],
+      "example": "Ask the child to choose which part of the rubric to check before you offer a suggestion.",
+      "ask": "What would you try first if I were not here?",
+      "avoid": "Avoid withdrawing required accommodations or supports.",
+      "check": "The child takes a next step with the support they need.",
+      "links": [
+        "class-compass"
+      ]
+    },
+    {
+      "id": "ask-teacher",
+      "section": "study-skills",
+      "cat": "support",
+      "title": "Ask a teacher for specific help",
+      "min": 1,
+      "max": 12,
+      "problem": "We are not sure when or how to ask for help.",
+      "steps": [
+        "Write down the assignment and exact question without sharing it publicly.",
+        "Describe what the student already tried.",
+        "Contact the teacher through the approved school channel and ask for a next step."
+      ],
+      "example": "“I tried the example and got stuck when I needed a common denominator. Could you show me one more example?”",
+      "ask": "What could the teacher explain that would help you continue?",
+      "avoid": "Avoid sending private student details to a public portal.",
+      "check": "The student has a clear question and knows how to request support.",
+      "links": [
+        "techguide"
+      ]
+    },
+    {
+      "id": "decimals-percent",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Connect decimals, fractions and percentages",
+      "min": 4,
+      "max": 8,
+      "problem": "My child does not see how decimals and percentages are related.",
+      "steps": [
+        "Draw a hundred-square grid. Shade 25 squares.",
+        "Write the shaded amount as a fraction, decimal and percent.",
+        "Compare the shaded amount with half and with the entire grid."
+      ],
+      "example": "25/100 = 1/4 = 0.25 = 25%. Half the grid is 50%.",
+      "ask": "How would you represent 0.6 on the same grid?",
+      "avoid": "Do not move decimal points without explaining what the numbers represent.",
+      "check": "Your child can explain why 0.6 equals 60%, using the grid.",
+      "links": [
+        "math-maze-adventures",
+        "pizza-dough-lab"
+      ]
+    },
+    {
+      "id": "ratios-rates",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Reason with ratios and unit rates",
+      "min": 5,
+      "max": 9,
+      "problem": "My child has trouble scaling recipes or comparing prices.",
+      "steps": [
+        "Write both quantities with their units.",
+        "Find the amount for one unit, when appropriate.",
+        "Multiply both parts of a ratio by the same factor to scale it."
+      ],
+      "example": "A recipe uses 2 cups of flour for 3 servings. For 6 servings, double both numbers: 4 cups for 6 servings. A $6 pack of 3 costs $2 per item.",
+      "ask": "Which quantities change together, and what stays the same?",
+      "avoid": "Do not compare total prices without considering the amount purchased.",
+      "check": "Your child can scale a ratio and explain a unit rate with units.",
+      "links": [
+        "pizza-dough-lab",
+        "budget-bites"
+      ]
+    },
+    {
+      "id": "coordinate-graphs",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Read coordinates and graphs",
+      "min": 4,
+      "max": 9,
+      "problem": "My child reverses x and y or misreads a graph.",
+      "steps": [
+        "Find the axis labels and scale first.",
+        "Start at the origin and move horizontally to x, then vertically to y.",
+        "Describe what a plotted point means in the context of the problem."
+      ],
+      "example": "On a graph of time in hours (x) and distance in miles (y), (2, 6) means 6 miles at 2 hours.",
+      "ask": "What changes if the horizontal and vertical values are switched?",
+      "avoid": "Do not assume every tick mark represents one unit.",
+      "check": "Your child can plot a point and describe its meaning using the axis labels.",
+      "links": [
+        "coordinate-pixel-art"
+      ]
+    },
+    {
+      "id": "graph-evidence",
+      "section": "homework-help",
+      "cat": "science",
+      "title": "Read a science table or graph",
+      "min": 5,
+      "max": 12,
+      "problem": "My child has data but does not know what it means.",
+      "steps": [
+        "Identify the variables, units and axis labels.",
+        "Compare two specific data values and look for a pattern.",
+        "Describe what the evidence supports and what it cannot establish."
+      ],
+      "example": "Three plants measured 4, 7 and 9 cm after one, two and three weeks (example measurements for one observation series). The measurements increase; they do not establish why.",
+      "ask": "Which values support your statement? What else would you need to test?",
+      "avoid": "Avoid claiming a cause from a graph alone.",
+      "check": "Your child uses specific values and distinguishes an observation from a conclusion.",
+      "links": [
+        "science-investigation-lab"
+      ]
+    },
+    {
+      "id": "revise-feedback",
+      "section": "homework-help",
+      "cat": "writing",
+      "title": "Turn teacher feedback into a revision",
+      "min": 4,
+      "max": 12,
+      "problem": "My child receives comments but does not know how to improve the work.",
+      "steps": [
+        "Read the teacher comment and restate it in your own words.",
+        "Choose one sentence or paragraph to revise first.",
+        "Compare the revised passage with the original and the assignment criteria."
+      ],
+      "example": "Feedback: add evidence. Instead of adding more opinion, choose a relevant detail from the assigned reading and explain how it supports the claim.",
+      "ask": "What did you change, and how does it answer the feedback?",
+      "avoid": "Do not rewrite the assignment for your child.",
+      "check": "Your child can point to a meaningful change and explain why it improves the work.",
+      "links": [
+        "ela-writing-workshop"
+      ]
+    },
+    {
+      "id": "read-aloud",
+      "section": "homework-help",
+      "cat": "reading",
+      "title": "Read a passage together",
+      "min": 1,
+      "max": 8,
+      "problem": "My child can say the words but has difficulty explaining the meaning.",
+      "steps": [
+        "Take turns reading short passages aloud or use an accessible text option.",
+        "Pause and explain the passage in your own words.",
+        "Return to the text to check a detail or clear up confusion."
+      ],
+      "example": "After a paragraph about a storm, ask what happened first and what detail shows that the weather changed.",
+      "ask": "What would you tell someone who has not read this yet?",
+      "avoid": "Do not turn every pause into a speed test.",
+      "check": "Your child can retell the meaning and locate a supporting detail.",
+      "links": [
+        "mystery-detectives",
+        "ascendant-reader"
+      ]
+    },
+    {
+      "id": "estimate-check",
+      "section": "homework-help",
+      "cat": "math",
+      "title": "Use estimation to catch mistakes",
+      "min": 3,
+      "max": 10,
+      "problem": "My child finishes a calculation but cannot tell if the answer is reasonable.",
+      "steps": [
+        "Round the numbers to make a quick estimate.",
+        "Solve the original problem using an appropriate strategy.",
+        "Compare the exact answer with the estimate and investigate large differences."
+      ],
+      "example": "19 × 31 is close to 20 × 30 = 600. The exact answer, 589, is reasonable.",
+      "ask": "Would 58.9 be reasonable here? Why or why not?",
+      "avoid": "Do not treat an estimate as the exact answer unless the task asks for approximation.",
+      "check": "Your child identifies an unreasonable answer and checks their work.",
+      "links": [
+        "multiplication-battleship",
+        "line-multiplication-lab"
+      ]
+    },
+    {
+      "id": "learning-choice",
+      "section": "study-skills",
+      "cat": "study",
+      "title": "Choose a useful practice activity",
+      "min": 5,
+      "max": 12,
+      "problem": "My child plays learning games but avoids the skill that needs practice.",
+      "steps": [
+        "Identify one skill from an assignment or teacher feedback.",
+        "Choose a short activity that practices that skill at a suitable level.",
+        "After practice, ask your child to solve or explain a fresh example away from the game."
+      ],
+      "example": "For multiplication facts, choose a focused round of Multiplication Battleship, then try three new facts on paper without the game.",
+      "ask": "What can you do now that was difficult before?",
+      "avoid": "Do not treat points, levels or play time as proof of mastery.",
+      "check": "Your child can transfer a practiced skill to a new example.",
+      "links": [
+        "multiplication-battleship",
+        "class-compass"
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "balance-lab",
+      "section": "homework-help",
+      "title": "Balance an equation",
+      "cat": "math",
+      "min": 6,
+      "max": 12,
+      "intro": "Practice a parent prompt for solving 5x + 7 = 12.",
+      "stages": [
+        [
+          "5x + 7 = 12",
+          "What is a useful first operation?",
+          [
+            "Subtract 7 from both sides",
+            "Divide only the left by 5",
+            "Subtract 12 from the right"
+          ],
+          0,
+          "Subtracting 7 from both sides preserves equality and leaves 5x = 5."
+        ],
+        [
+          "5x = 5",
+          "What comes next?",
+          [
+            "Add 5 to both sides",
+            "Divide both sides by 5",
+            "Remove x"
+          ],
+          1,
+          "Dividing both sides by 5 isolates x, giving x = 1."
+        ],
+        [
+          "x = 1",
+          "How should you verify the answer?",
+          [
+            "Check whether the handwriting is neat",
+            "Assume it is correct",
+            "Substitute 1 into the original equation"
+          ],
+          2,
+          "5(1) + 7 = 12, so the original equality holds."
+        ]
+      ]
+    },
+    {
+      "id": "evidence-lab",
+      "section": "homework-help",
+      "title": "Coach an evidence-based response",
+      "cat": "writing",
+      "min": 4,
+      "max": 12,
+      "intro": "Practice helping without writing the response for your child.",
+      "stages": [
+        [
+          "Reading passage",
+          "A fictional passage says: Ana packed a map and water before hiking. What does it show about Ana?",
+          [
+            "She is prepared",
+            "She is the fastest hiker",
+            "She dislikes walking"
+          ],
+          0,
+          "Packing useful supplies supports the inference that she is prepared."
+        ],
+        [
+          "Choose evidence",
+          "Which detail supports that inference?",
+          [
+            "The title of the passage",
+            "Ana packed a map and water",
+            "A personal story about a hike"
+          ],
+          1,
+          "Specific details from the text provide relevant evidence."
+        ],
+        [
+          "Parent prompt",
+          "Which question encourages the child to explain reasoning?",
+          [
+            "Can I write the answer for you?",
+            "Can you copy my sentence?",
+            "How do the map and water help show she is prepared?"
+          ],
+          2,
+          "This asks the child to connect the evidence to the claim."
+        ]
+      ]
+    },
+    {
+      "id": "project-lab",
+      "section": "study-skills",
+      "title": "Rescue a project deadline",
+      "cat": "planning",
+      "min": 4,
+      "max": 12,
+      "intro": "Practice breaking a fictional project into manageable pieces.",
+      "stages": [
+        [
+          "Due Friday",
+          "A poster is due Friday. Today is Monday. What do you check first?",
+          [
+            "The rubric and due date",
+            "The student’s favorite game",
+            "Only the final grade"
+          ],
+          0,
+          "The rubric identifies requirements, and the due date sets the time available."
+        ],
+        [
+          "Tuesday and Wednesday",
+          "What is a useful plan?",
+          [
+            "Finish everything Friday night",
+            "Plan a draft, then schedule revision before Friday",
+            "Wait until a reminder arrives"
+          ],
+          1,
+          "Separate milestones give room to review and fix problems."
+        ],
+        [
+          "Wednesday check-in",
+          "The draft is incomplete. What is the next response?",
+          [
+            "Do the remaining work for the child",
+            "Ignore the deadline",
+            "Identify the missing step and adjust the plan"
+          ],
+          2,
+          "A specific next action is more useful than taking over or ignoring the problem."
+        ]
+      ]
+    },
+    {
+      "id": "study-lab",
+      "section": "study-skills",
+      "title": "Choose a better study strategy",
+      "cat": "study",
+      "min": 3,
+      "max": 12,
+      "intro": "Help a fictional student prepare for a vocabulary quiz.",
+      "stages": [
+        [
+          "Quiz on Friday",
+          "Which plan allows repeated practice?",
+          [
+            "Read everything once Thursday",
+            "Try short reviews Monday, Wednesday and Thursday",
+            "Skip the difficult words"
+          ],
+          1,
+          "Multiple brief reviews allow opportunities to remember and correct errors."
+        ],
+        [
+          "Review session",
+          "What is a useful way to check learning?",
+          [
+            "Look at the definitions continuously",
+            "Judge by how familiar the page looks",
+            "Cover the definitions and explain each word from memory"
+          ],
+          2,
+          "Retrieving an answer helps reveal which words need more practice."
+        ],
+        [
+          "After checking",
+          "Two definitions were incorrect. What should you do?",
+          [
+            "Correct them and revisit them later",
+            "Give up on those words",
+            "Mark them correct anyway"
+          ],
+          0,
+          "Feedback and later practice help address gaps."
+        ]
+      ]
+    }
+  ]
+}
